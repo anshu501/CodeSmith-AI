@@ -1,0 +1,2 @@
+# CodeSmith AI
+CodeSmithAI
