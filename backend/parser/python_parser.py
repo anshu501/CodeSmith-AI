@@ -1,0 +1,215 @@
+from tree_sitter import Language, Parser
+import tree_sitter_python
+
+
+# --------------------------------------------------
+# 1. Configure Python language for Tree-sitter
+# --------------------------------------------------
+
+PYTHON_LANGUAGE = Language(
+    tree_sitter_python.language()
+)
+
+parser = Parser(PYTHON_LANGUAGE)
+
+
+# --------------------------------------------------
+# 2. Parse a Python file
+# --------------------------------------------------
+
+def parse_python_file(file_path: str):
+    """
+    Read a Python source file and parse it
+    using Tree-sitter.
+
+    Returns:
+        tree: Tree-sitter syntax tree
+        source_code: Original source code as bytes
+    """
+
+    with open(file_path, "rb") as file:
+        source_code = file.read()
+
+    tree = parser.parse(source_code)
+
+    return tree, source_code
+
+
+# --------------------------------------------------
+# 3. Extract functions and classes
+# --------------------------------------------------
+
+def extract_code_entities(tree, source_code):
+    """
+    Extract functions and classes from
+    the Tree-sitter syntax tree.
+    """
+
+    functions = []
+    classes = []
+
+    def walk(node):
+
+        # ------------------------------------------
+        # Function definition
+        # ------------------------------------------
+
+        if node.type == "function_definition":
+
+            name_node = node.child_by_field_name("name")
+
+            if name_node:
+
+                name = source_code[
+                    name_node.start_byte:
+                    name_node.end_byte
+                ].decode("utf-8")
+
+                functions.append({
+                    "name": name,
+                    "start_line": node.start_point[0] + 1,
+                    "end_line": node.end_point[0] + 1
+                })
+
+        # ------------------------------------------
+        # Class definition
+        # ------------------------------------------
+
+        elif node.type == "class_definition":
+
+            name_node = node.child_by_field_name("name")
+
+            if name_node:
+
+                name = source_code[
+                    name_node.start_byte:
+                    name_node.end_byte
+                ].decode("utf-8")
+
+                classes.append({
+                    "name": name,
+                    "start_line": node.start_point[0] + 1,
+                    "end_line": node.end_point[0] + 1
+                })
+
+        # ------------------------------------------
+        # Visit child nodes
+        # ------------------------------------------
+
+        for child in node.children:
+            walk(child)
+
+    # Start walking from the root
+    walk(tree.root_node)
+
+    return {
+        "functions": functions,
+        "classes": classes
+    }
+
+
+# --------------------------------------------------
+# 4. Test the parser
+# --------------------------------------------------
+
+if __name__ == "__main__":
+
+    # Path to the Requests repository that
+    # CodeSmith previously cloned
+    file_path = "repositories/requests/src/requests/api.py"
+
+    print("=" * 60)
+    print("CodeSmith AI - Python Code Parser")
+    print("=" * 60)
+
+    print(f"\nParsing file:")
+    print(file_path)
+
+    try:
+
+        # Parse the Python file
+        tree, source_code = parse_python_file(file_path)
+
+        # Extract classes and functions
+        entities = extract_code_entities(
+            tree,
+            source_code
+        )
+
+        # ------------------------------------------
+        # Display functions
+        # ------------------------------------------
+
+        print("\n" + "=" * 60)
+        print("FUNCTIONS")
+        print("=" * 60)
+
+        if entities["functions"]:
+
+            for function in entities["functions"]:
+
+                print(
+                    f"\nFunction: {function['name']}"
+                )
+
+                print(
+                    f"Lines: "
+                    f"{function['start_line']}"
+                    f"-"
+                    f"{function['end_line']}"
+                )
+
+        else:
+
+            print("\nNo functions found.")
+
+        # ------------------------------------------
+        # Display classes
+        # ------------------------------------------
+
+        print("\n" + "=" * 60)
+        print("CLASSES")
+        print("=" * 60)
+
+        if entities["classes"]:
+
+            for class_info in entities["classes"]:
+
+                print(
+                    f"\nClass: {class_info['name']}"
+                )
+
+                print(
+                    f"Lines: "
+                    f"{class_info['start_line']}"
+                    f"-"
+                    f"{class_info['end_line']}"
+                )
+
+        else:
+
+            print("\nNo classes found.")
+
+        # ------------------------------------------
+        # Parsing status
+        # ------------------------------------------
+
+        print("\n" + "=" * 60)
+        print("PARSING COMPLETE")
+        print("=" * 60)
+
+    except FileNotFoundError:
+
+        print("\nERROR: File not found.")
+
+        print(
+            "\nMake sure the Requests repository "
+            "has been cloned and this path exists:"
+        )
+
+        print(file_path)
+
+    except Exception as e:
+
+        print("\nERROR while parsing:")
+        print(str(e))
