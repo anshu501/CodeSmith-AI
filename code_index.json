@@ -1,0 +1,4269 @@
+{
+    "repository": "repositories/requests",
+    "files": [
+        {
+            "file": "repositories/requests\\setup.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\docs\\conf.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\docs\\_themes\\flask_theme_support.py",
+            "functions": [],
+            "classes": [
+                {
+                    "name": "FlaskyStyle",
+                    "start_line": 7,
+                    "end_line": 86
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\adapters.py",
+            "functions": [
+                {
+                    "name": "SOCKSProxyManager",
+                    "start_line": 66,
+                    "end_line": 67
+                },
+                {
+                    "name": "_urllib3_request_context",
+                    "start_line": 85,
+                    "end_line": 119
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 125,
+                    "end_line": 126
+                },
+                {
+                    "name": "send",
+                    "start_line": 128,
+                    "end_line": 151
+                },
+                {
+                    "name": "close",
+                    "start_line": 153,
+                    "end_line": 155
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 201,
+                    "end_line": 221
+                },
+                {
+                    "name": "__getstate__",
+                    "start_line": 223,
+                    "end_line": 224
+                },
+                {
+                    "name": "__setstate__",
+                    "start_line": 226,
+                    "end_line": 237
+                },
+                {
+                    "name": "init_poolmanager",
+                    "start_line": 239,
+                    "end_line": 267
+                },
+                {
+                    "name": "proxy_manager_for",
+                    "start_line": 269,
+                    "end_line": 305
+                },
+                {
+                    "name": "cert_verify",
+                    "start_line": 307,
+                    "end_line": 363
+                },
+                {
+                    "name": "build_response",
+                    "start_line": 365,
+                    "end_line": 401
+                },
+                {
+                    "name": "build_connection_pool_key_attributes",
+                    "start_line": 403,
+                    "end_line": 453
+                },
+                {
+                    "name": "get_connection_with_tls_context",
+                    "start_line": 455,
+                    "end_line": 510
+                },
+                {
+                    "name": "get_connection",
+                    "start_line": 512,
+                    "end_line": 553
+                },
+                {
+                    "name": "close",
+                    "start_line": 555,
+                    "end_line": 563
+                },
+                {
+                    "name": "request_url",
+                    "start_line": 565,
+                    "end_line": 597
+                },
+                {
+                    "name": "add_headers",
+                    "start_line": 599,
+                    "end_line": 611
+                },
+                {
+                    "name": "proxy_headers",
+                    "start_line": 613,
+                    "end_line": 632
+                },
+                {
+                    "name": "send",
+                    "start_line": 634,
+                    "end_line": 748
+                }
+            ],
+            "classes": [
+                {
+                    "name": "BaseAdapter",
+                    "start_line": 122,
+                    "end_line": 155
+                },
+                {
+                    "name": "HTTPAdapter",
+                    "start_line": 158,
+                    "end_line": 748
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\api.py",
+            "functions": [
+                {
+                    "name": "request",
+                    "start_line": 24,
+                    "end_line": 71
+                },
+                {
+                    "name": "get",
+                    "start_line": 74,
+                    "end_line": 87
+                },
+                {
+                    "name": "options",
+                    "start_line": 90,
+                    "end_line": 99
+                },
+                {
+                    "name": "head",
+                    "start_line": 102,
+                    "end_line": 114
+                },
+                {
+                    "name": "post",
+                    "start_line": 117,
+                    "end_line": 134
+                },
+                {
+                    "name": "put",
+                    "start_line": 137,
+                    "end_line": 151
+                },
+                {
+                    "name": "patch",
+                    "start_line": 154,
+                    "end_line": 168
+                },
+                {
+                    "name": "delete",
+                    "start_line": 171,
+                    "end_line": 180
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\auth.py",
+            "functions": [
+                {
+                    "name": "_basic_auth_str",
+                    "start_line": 34,
+                    "end_line": 75
+                },
+                {
+                    "name": "__call__",
+                    "start_line": 81,
+                    "end_line": 82
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 92,
+                    "end_line": 92
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 94,
+                    "end_line": 94
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 96,
+                    "end_line": 98
+                },
+                {
+                    "name": "__eq__",
+                    "start_line": 100,
+                    "end_line": 106
+                },
+                {
+                    "name": "__ne__",
+                    "start_line": 108,
+                    "end_line": 109
+                },
+                {
+                    "name": "__call__",
+                    "start_line": 111,
+                    "end_line": 113
+                },
+                {
+                    "name": "__call__",
+                    "start_line": 119,
+                    "end_line": 121
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 137,
+                    "end_line": 137
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 139,
+                    "end_line": 139
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 141,
+                    "end_line": 145
+                },
+                {
+                    "name": "init_per_thread_state",
+                    "start_line": 147,
+                    "end_line": 155
+                },
+                {
+                    "name": "build_digest_header",
+                    "start_line": 157,
+                    "end_line": 266
+                },
+                {
+                    "name": "md5_utf8",
+                    "start_line": 176,
+                    "end_line": 179
+                },
+                {
+                    "name": "sha_utf8",
+                    "start_line": 184,
+                    "end_line": 187
+                },
+                {
+                    "name": "sha256_utf8",
+                    "start_line": 192,
+                    "end_line": 195
+                },
+                {
+                    "name": "sha512_utf8",
+                    "start_line": 200,
+                    "end_line": 203
+                },
+                {
+                    "name": "KD",
+                    "start_line": 210,
+                    "end_line": 211
+                },
+                {
+                    "name": "handle_redirect",
+                    "start_line": 268,
+                    "end_line": 271
+                },
+                {
+                    "name": "handle_401",
+                    "start_line": 273,
+                    "end_line": 319
+                },
+                {
+                    "name": "__call__",
+                    "start_line": 321,
+                    "end_line": 343
+                },
+                {
+                    "name": "__eq__",
+                    "start_line": 345,
+                    "end_line": 351
+                },
+                {
+                    "name": "__ne__",
+                    "start_line": 353,
+                    "end_line": 354
+                }
+            ],
+            "classes": [
+                {
+                    "name": "AuthBase",
+                    "start_line": 78,
+                    "end_line": 82
+                },
+                {
+                    "name": "HTTPBasicAuth",
+                    "start_line": 85,
+                    "end_line": 113
+                },
+                {
+                    "name": "HTTPProxyAuth",
+                    "start_line": 116,
+                    "end_line": 121
+                },
+                {
+                    "name": "HTTPDigestAuth",
+                    "start_line": 124,
+                    "end_line": 354
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\certs.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\compat.py",
+            "functions": [
+                {
+                    "name": "_resolve_char_detection",
+                    "start_line": 36,
+                    "end_line": 45
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\cookies.py",
+            "functions": [
+                {
+                    "name": "__init__",
+                    "start_line": 45,
+                    "end_line": 49
+                },
+                {
+                    "name": "get_type",
+                    "start_line": 51,
+                    "end_line": 52
+                },
+                {
+                    "name": "get_host",
+                    "start_line": 54,
+                    "end_line": 55
+                },
+                {
+                    "name": "get_origin_req_host",
+                    "start_line": 57,
+                    "end_line": 58
+                },
+                {
+                    "name": "get_full_url",
+                    "start_line": 60,
+                    "end_line": 78
+                },
+                {
+                    "name": "is_unverifiable",
+                    "start_line": 80,
+                    "end_line": 81
+                },
+                {
+                    "name": "has_header",
+                    "start_line": 83,
+                    "end_line": 84
+                },
+                {
+                    "name": "get_header",
+                    "start_line": 86,
+                    "end_line": 87
+                },
+                {
+                    "name": "add_header",
+                    "start_line": 89,
+                    "end_line": 93
+                },
+                {
+                    "name": "add_unredirected_header",
+                    "start_line": 95,
+                    "end_line": 96
+                },
+                {
+                    "name": "get_new_headers",
+                    "start_line": 98,
+                    "end_line": 99
+                },
+                {
+                    "name": "unverifiable",
+                    "start_line": 102,
+                    "end_line": 103
+                },
+                {
+                    "name": "origin_req_host",
+                    "start_line": 106,
+                    "end_line": 107
+                },
+                {
+                    "name": "host",
+                    "start_line": 110,
+                    "end_line": 111
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 121,
+                    "end_line": 126
+                },
+                {
+                    "name": "info",
+                    "start_line": 128,
+                    "end_line": 129
+                },
+                {
+                    "name": "getheaders",
+                    "start_line": 131,
+                    "end_line": 132
+                },
+                {
+                    "name": "extract_cookies_to_jar",
+                    "start_line": 135,
+                    "end_line": 150
+                },
+                {
+                    "name": "get_cookie_header",
+                    "start_line": 153,
+                    "end_line": 161
+                },
+                {
+                    "name": "remove_cookie_by_name",
+                    "start_line": 164,
+                    "end_line": 182
+                },
+                {
+                    "name": "get",
+                    "start_line": 211,
+                    "end_line": 227
+                },
+                {
+                    "name": "set",
+                    "start_line": 229,
+                    "end_line": 248
+                },
+                {
+                    "name": "iterkeys",
+                    "start_line": 250,
+                    "end_line": 257
+                },
+                {
+                    "name": "keys",
+                    "start_line": 259,
+                    "end_line": 265
+                },
+                {
+                    "name": "itervalues",
+                    "start_line": 267,
+                    "end_line": 274
+                },
+                {
+                    "name": "values",
+                    "start_line": 276,
+                    "end_line": 282
+                },
+                {
+                    "name": "iteritems",
+                    "start_line": 284,
+                    "end_line": 291
+                },
+                {
+                    "name": "items",
+                    "start_line": 293,
+                    "end_line": 300
+                },
+                {
+                    "name": "list_domains",
+                    "start_line": 302,
+                    "end_line": 308
+                },
+                {
+                    "name": "list_paths",
+                    "start_line": 310,
+                    "end_line": 316
+                },
+                {
+                    "name": "multiple_domains",
+                    "start_line": 318,
+                    "end_line": 329
+                },
+                {
+                    "name": "get_dict",
+                    "start_line": 331,
+                    "end_line": 346
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 348,
+                    "end_line": 350
+                },
+                {
+                    "name": "__contains__",
+                    "start_line": 352,
+                    "end_line": 356
+                },
+                {
+                    "name": "__getitem__",
+                    "start_line": 358,
+                    "end_line": 365
+                },
+                {
+                    "name": "__setitem__",
+                    "start_line": 367,
+                    "end_line": 374
+                },
+                {
+                    "name": "__delitem__",
+                    "start_line": 376,
+                    "end_line": 380
+                },
+                {
+                    "name": "set_cookie",
+                    "start_line": 382,
+                    "end_line": 389
+                },
+                {
+                    "name": "update",
+                    "start_line": 391,
+                    "end_line": 399
+                },
+                {
+                    "name": "_find",
+                    "start_line": 401,
+                    "end_line": 421
+                },
+                {
+                    "name": "_find_no_duplicates",
+                    "start_line": 423,
+                    "end_line": 452
+                },
+                {
+                    "name": "__getstate__",
+                    "start_line": 454,
+                    "end_line": 459
+                },
+                {
+                    "name": "__setstate__",
+                    "start_line": 461,
+                    "end_line": 465
+                },
+                {
+                    "name": "copy",
+                    "start_line": 467,
+                    "end_line": 472
+                },
+                {
+                    "name": "get_policy",
+                    "start_line": 474,
+                    "end_line": 476
+                },
+                {
+                    "name": "_copy_cookie_jar",
+                    "start_line": 479,
+                    "end_line": 491
+                },
+                {
+                    "name": "create_cookie",
+                    "start_line": 494,
+                    "end_line": 528
+                },
+                {
+                    "name": "morsel_to_cookie",
+                    "start_line": 531,
+                    "end_line": 557
+                },
+                {
+                    "name": "cookiejar_from_dict",
+                    "start_line": 564,
+                    "end_line": 568
+                },
+                {
+                    "name": "cookiejar_from_dict",
+                    "start_line": 572,
+                    "end_line": 576
+                },
+                {
+                    "name": "cookiejar_from_dict",
+                    "start_line": 579,
+                    "end_line": 601
+                },
+                {
+                    "name": "merge_cookies",
+                    "start_line": 604,
+                    "end_line": 625
+                }
+            ],
+            "classes": [
+                {
+                    "name": "MockRequest",
+                    "start_line": 31,
+                    "end_line": 111
+                },
+                {
+                    "name": "MockResponse",
+                    "start_line": 114,
+                    "end_line": 132
+                },
+                {
+                    "name": "CookieConflictError",
+                    "start_line": 185,
+                    "end_line": 188
+                },
+                {
+                    "name": "RequestsCookieJar",
+                    "start_line": 191,
+                    "end_line": 476
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\exceptions.py",
+            "functions": [
+                {
+                    "name": "__init__",
+                    "start_line": 28,
+                    "end_line": 35
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 45,
+                    "end_line": 53
+                },
+                {
+                    "name": "__reduce__",
+                    "start_line": 55,
+                    "end_line": 63
+                }
+            ],
+            "classes": [
+                {
+                    "name": "RequestException",
+                    "start_line": 20,
+                    "end_line": 35
+                },
+                {
+                    "name": "InvalidJSONError",
+                    "start_line": 38,
+                    "end_line": 39
+                },
+                {
+                    "name": "JSONDecodeError",
+                    "start_line": 42,
+                    "end_line": 63
+                },
+                {
+                    "name": "HTTPError",
+                    "start_line": 66,
+                    "end_line": 67
+                },
+                {
+                    "name": "ConnectionError",
+                    "start_line": 70,
+                    "end_line": 71
+                },
+                {
+                    "name": "ProxyError",
+                    "start_line": 74,
+                    "end_line": 75
+                },
+                {
+                    "name": "SSLError",
+                    "start_line": 78,
+                    "end_line": 79
+                },
+                {
+                    "name": "Timeout",
+                    "start_line": 82,
+                    "end_line": 88
+                },
+                {
+                    "name": "ConnectTimeout",
+                    "start_line": 91,
+                    "end_line": 95
+                },
+                {
+                    "name": "ReadTimeout",
+                    "start_line": 98,
+                    "end_line": 99
+                },
+                {
+                    "name": "URLRequired",
+                    "start_line": 102,
+                    "end_line": 103
+                },
+                {
+                    "name": "TooManyRedirects",
+                    "start_line": 106,
+                    "end_line": 107
+                },
+                {
+                    "name": "MissingSchema",
+                    "start_line": 110,
+                    "end_line": 111
+                },
+                {
+                    "name": "InvalidSchema",
+                    "start_line": 114,
+                    "end_line": 115
+                },
+                {
+                    "name": "InvalidURL",
+                    "start_line": 118,
+                    "end_line": 119
+                },
+                {
+                    "name": "InvalidHeader",
+                    "start_line": 122,
+                    "end_line": 123
+                },
+                {
+                    "name": "InvalidProxyURL",
+                    "start_line": 126,
+                    "end_line": 127
+                },
+                {
+                    "name": "ChunkedEncodingError",
+                    "start_line": 130,
+                    "end_line": 131
+                },
+                {
+                    "name": "ContentDecodingError",
+                    "start_line": 134,
+                    "end_line": 135
+                },
+                {
+                    "name": "StreamConsumedError",
+                    "start_line": 138,
+                    "end_line": 139
+                },
+                {
+                    "name": "RetryError",
+                    "start_line": 142,
+                    "end_line": 143
+                },
+                {
+                    "name": "UnrewindableBodyError",
+                    "start_line": 146,
+                    "end_line": 147
+                },
+                {
+                    "name": "RequestsWarning",
+                    "start_line": 153,
+                    "end_line": 154
+                },
+                {
+                    "name": "FileModeWarning",
+                    "start_line": 157,
+                    "end_line": 158
+                },
+                {
+                    "name": "RequestsDependencyWarning",
+                    "start_line": 161,
+                    "end_line": 162
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\help.py",
+            "functions": [
+                {
+                    "name": "_implementation",
+                    "start_line": 35,
+                    "end_line": 64
+                },
+                {
+                    "name": "info",
+                    "start_line": 67,
+                    "end_line": 123
+                },
+                {
+                    "name": "main",
+                    "start_line": 126,
+                    "end_line": 128
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\hooks.py",
+            "functions": [
+                {
+                    "name": "default_hooks",
+                    "start_line": 25,
+                    "end_line": 26
+                },
+                {
+                    "name": "dispatch_hook",
+                    "start_line": 32,
+                    "end_line": 48
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\models.py",
+            "functions": [
+                {
+                    "name": "path_url",
+                    "start_line": 112,
+                    "end_line": 130
+                },
+                {
+                    "name": "_encode_params",
+                    "start_line": 134,
+                    "end_line": 134
+                },
+                {
+                    "name": "_encode_params",
+                    "start_line": 138,
+                    "end_line": 138
+                },
+                {
+                    "name": "_encode_params",
+                    "start_line": 142,
+                    "end_line": 144
+                },
+                {
+                    "name": "_encode_params",
+                    "start_line": 148,
+                    "end_line": 148
+                },
+                {
+                    "name": "_encode_params",
+                    "start_line": 151,
+                    "end_line": 180
+                },
+                {
+                    "name": "_encode_files",
+                    "start_line": 183,
+                    "end_line": 251
+                },
+                {
+                    "name": "register_hook",
+                    "start_line": 257,
+                    "end_line": 270
+                },
+                {
+                    "name": "deregister_hook",
+                    "start_line": 272,
+                    "end_line": 281
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 323,
+                    "end_line": 355
+                },
+                {
+                    "name": "__repr__",
+                    "start_line": 357,
+                    "end_line": 358
+                },
+                {
+                    "name": "prepare",
+                    "start_line": 360,
+                    "end_line": 375
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 407,
+                    "end_line": 422
+                },
+                {
+                    "name": "prepare",
+                    "start_line": 424,
+                    "end_line": 451
+                },
+                {
+                    "name": "__repr__",
+                    "start_line": 453,
+                    "end_line": 454
+                },
+                {
+                    "name": "copy",
+                    "start_line": 456,
+                    "end_line": 465
+                },
+                {
+                    "name": "prepare_method",
+                    "start_line": 467,
+                    "end_line": 471
+                },
+                {
+                    "name": "_get_idna_encoded_host",
+                    "start_line": 474,
+                    "end_line": 481
+                },
+                {
+                    "name": "prepare_url",
+                    "start_line": 483,
+                    "end_line": 563
+                },
+                {
+                    "name": "prepare_headers",
+                    "start_line": 565,
+                    "end_line": 574
+                },
+                {
+                    "name": "prepare_body",
+                    "start_line": 576,
+                    "end_line": 652
+                },
+                {
+                    "name": "prepare_content_length",
+                    "start_line": 654,
+                    "end_line": 668
+                },
+                {
+                    "name": "prepare_auth",
+                    "start_line": 670,
+                    "end_line": 697
+                },
+                {
+                    "name": "prepare_cookies",
+                    "start_line": 699,
+                    "end_line": 720
+                },
+                {
+                    "name": "prepare_hooks",
+                    "start_line": 722,
+                    "end_line": 729
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 765,
+                    "end_line": 810
+                },
+                {
+                    "name": "__enter__",
+                    "start_line": 812,
+                    "end_line": 813
+                },
+                {
+                    "name": "__exit__",
+                    "start_line": 815,
+                    "end_line": 816
+                },
+                {
+                    "name": "__getstate__",
+                    "start_line": 818,
+                    "end_line": 824
+                },
+                {
+                    "name": "__setstate__",
+                    "start_line": 826,
+                    "end_line": 832
+                },
+                {
+                    "name": "__repr__",
+                    "start_line": 834,
+                    "end_line": 835
+                },
+                {
+                    "name": "__bool__",
+                    "start_line": 837,
+                    "end_line": 845
+                },
+                {
+                    "name": "__nonzero__",
+                    "start_line": 847,
+                    "end_line": 855
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 857,
+                    "end_line": 859
+                },
+                {
+                    "name": "ok",
+                    "start_line": 862,
+                    "end_line": 874
+                },
+                {
+                    "name": "is_redirect",
+                    "start_line": 877,
+                    "end_line": 881
+                },
+                {
+                    "name": "is_permanent_redirect",
+                    "start_line": 884,
+                    "end_line": 889
+                },
+                {
+                    "name": "next",
+                    "start_line": 892,
+                    "end_line": 894
+                },
+                {
+                    "name": "apparent_encoding",
+                    "start_line": 897,
+                    "end_line": 904
+                },
+                {
+                    "name": "iter_content",
+                    "start_line": 907,
+                    "end_line": 909
+                },
+                {
+                    "name": "iter_content",
+                    "start_line": 911,
+                    "end_line": 913
+                },
+                {
+                    "name": "iter_content",
+                    "start_line": 914,
+                    "end_line": 977
+                },
+                {
+                    "name": "generate",
+                    "start_line": 935,
+                    "end_line": 956
+                },
+                {
+                    "name": "iter_lines",
+                    "start_line": 980,
+                    "end_line": 985
+                },
+                {
+                    "name": "iter_lines",
+                    "start_line": 987,
+                    "end_line": 993
+                },
+                {
+                    "name": "iter_lines",
+                    "start_line": 994,
+                    "end_line": 1032
+                },
+                {
+                    "name": "content",
+                    "start_line": 1035,
+                    "end_line": 1051
+                },
+                {
+                    "name": "text",
+                    "start_line": 1054,
+                    "end_line": 1089
+                },
+                {
+                    "name": "json",
+                    "start_line": 1091,
+                    "end_line": 1124
+                },
+                {
+                    "name": "links",
+                    "start_line": 1127,
+                    "end_line": 1142
+                },
+                {
+                    "name": "raise_for_status",
+                    "start_line": 1144,
+                    "end_line": 1171
+                },
+                {
+                    "name": "close",
+                    "start_line": 1173,
+                    "end_line": 1184
+                }
+            ],
+            "classes": [
+                {
+                    "name": "RequestEncodingMixin",
+                    "start_line": 108,
+                    "end_line": 251
+                },
+                {
+                    "name": "RequestHooksMixin",
+                    "start_line": 254,
+                    "end_line": 281
+                },
+                {
+                    "name": "Request",
+                    "start_line": 284,
+                    "end_line": 375
+                },
+                {
+                    "name": "PreparedRequest",
+                    "start_line": 378,
+                    "end_line": 729
+                },
+                {
+                    "name": "Response",
+                    "start_line": 732,
+                    "end_line": 1184
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\packages.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\sessions.py",
+            "functions": [
+                {
+                    "name": "merge_setting",
+                    "start_line": 76,
+                    "end_line": 105
+                },
+                {
+                    "name": "merge_hooks",
+                    "start_line": 108,
+                    "end_line": 124
+                },
+                {
+                    "name": "send",
+                    "start_line": 132,
+                    "end_line": 132
+                },
+                {
+                    "name": "get_redirect_target",
+                    "start_line": 134,
+                    "end_line": 152
+                },
+                {
+                    "name": "should_strip_auth",
+                    "start_line": 154,
+                    "end_line": 184
+                },
+                {
+                    "name": "resolve_redirects",
+                    "start_line": 186,
+                    "end_line": 307
+                },
+                {
+                    "name": "rebuild_auth",
+                    "start_line": 309,
+                    "end_line": 332
+                },
+                {
+                    "name": "rebuild_proxies",
+                    "start_line": 334,
+                    "end_line": 368
+                },
+                {
+                    "name": "rebuild_method",
+                    "start_line": 370,
+                    "end_line": 392
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 442,
+                    "end_line": 503
+                },
+                {
+                    "name": "__enter__",
+                    "start_line": 505,
+                    "end_line": 506
+                },
+                {
+                    "name": "__exit__",
+                    "start_line": 508,
+                    "end_line": 509
+                },
+                {
+                    "name": "prepare_request",
+                    "start_line": 511,
+                    "end_line": 555
+                },
+                {
+                    "name": "request",
+                    "start_line": 557,
+                    "end_line": 653
+                },
+                {
+                    "name": "get",
+                    "start_line": 655,
+                    "end_line": 671
+                },
+                {
+                    "name": "options",
+                    "start_line": 673,
+                    "end_line": 682
+                },
+                {
+                    "name": "head",
+                    "start_line": 684,
+                    "end_line": 693
+                },
+                {
+                    "name": "post",
+                    "start_line": 695,
+                    "end_line": 712
+                },
+                {
+                    "name": "put",
+                    "start_line": 714,
+                    "end_line": 726
+                },
+                {
+                    "name": "patch",
+                    "start_line": 728,
+                    "end_line": 740
+                },
+                {
+                    "name": "delete",
+                    "start_line": 742,
+                    "end_line": 750
+                },
+                {
+                    "name": "send",
+                    "start_line": 752,
+                    "end_line": 829
+                },
+                {
+                    "name": "merge_environment_settings",
+                    "start_line": 831,
+                    "end_line": 868
+                },
+                {
+                    "name": "get_adapter",
+                    "start_line": 870,
+                    "end_line": 881
+                },
+                {
+                    "name": "close",
+                    "start_line": 883,
+                    "end_line": 886
+                },
+                {
+                    "name": "mount",
+                    "start_line": 888,
+                    "end_line": 897
+                },
+                {
+                    "name": "__getstate__",
+                    "start_line": 899,
+                    "end_line": 901
+                },
+                {
+                    "name": "__setstate__",
+                    "start_line": 903,
+                    "end_line": 905
+                },
+                {
+                    "name": "session",
+                    "start_line": 908,
+                    "end_line": 920
+                }
+            ],
+            "classes": [
+                {
+                    "name": "SessionRedirectMixin",
+                    "start_line": 127,
+                    "end_line": 392
+                },
+                {
+                    "name": "Session",
+                    "start_line": 395,
+                    "end_line": 905
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\status_codes.py",
+            "functions": [
+                {
+                    "name": "_init",
+                    "start_line": 109,
+                    "end_line": 125
+                },
+                {
+                    "name": "doc",
+                    "start_line": 116,
+                    "end_line": 118
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\structures.py",
+            "functions": [
+                {
+                    "name": "__init__",
+                    "start_line": 49,
+                    "end_line": 57
+                },
+                {
+                    "name": "__setitem__",
+                    "start_line": 59,
+                    "end_line": 62
+                },
+                {
+                    "name": "__getitem__",
+                    "start_line": 64,
+                    "end_line": 65
+                },
+                {
+                    "name": "__delitem__",
+                    "start_line": 67,
+                    "end_line": 68
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 70,
+                    "end_line": 71
+                },
+                {
+                    "name": "__len__",
+                    "start_line": 73,
+                    "end_line": 74
+                },
+                {
+                    "name": "lower_items",
+                    "start_line": 76,
+                    "end_line": 78
+                },
+                {
+                    "name": "__eq__",
+                    "start_line": 80,
+                    "end_line": 86
+                },
+                {
+                    "name": "copy",
+                    "start_line": 89,
+                    "end_line": 90
+                },
+                {
+                    "name": "__repr__",
+                    "start_line": 92,
+                    "end_line": 93
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 101,
+                    "end_line": 103
+                },
+                {
+                    "name": "__repr__",
+                    "start_line": 105,
+                    "end_line": 106
+                },
+                {
+                    "name": "__getattr__",
+                    "start_line": 108,
+                    "end_line": 116
+                },
+                {
+                    "name": "__getitem__",
+                    "start_line": 118,
+                    "end_line": 121
+                },
+                {
+                    "name": "get",
+                    "start_line": 124,
+                    "end_line": 124
+                },
+                {
+                    "name": "get",
+                    "start_line": 127,
+                    "end_line": 127
+                },
+                {
+                    "name": "get",
+                    "start_line": 129,
+                    "end_line": 130
+                }
+            ],
+            "classes": [
+                {
+                    "name": "CaseInsensitiveDict",
+                    "start_line": 20,
+                    "end_line": 93
+                },
+                {
+                    "name": "LookupDict",
+                    "start_line": 96,
+                    "end_line": 130
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\utils.py",
+            "functions": [
+                {
+                    "name": "proxy_bypass_registry",
+                    "start_line": 99,
+                    "end_line": 135
+                },
+                {
+                    "name": "proxy_bypass",
+                    "start_line": 137,
+                    "end_line": 146
+                },
+                {
+                    "name": "dict_to_sequence",
+                    "start_line": 149,
+                    "end_line": 157
+                },
+                {
+                    "name": "super_len",
+                    "start_line": 160,
+                    "end_line": 228
+                },
+                {
+                    "name": "get_netrc_auth",
+                    "start_line": 231,
+                    "end_line": 280
+                },
+                {
+                    "name": "guess_filename",
+                    "start_line": 283,
+                    "end_line": 287
+                },
+                {
+                    "name": "extract_zipped_paths",
+                    "start_line": 290,
+                    "end_line": 325
+                },
+                {
+                    "name": "atomic_open",
+                    "start_line": 329,
+                    "end_line": 338
+                },
+                {
+                    "name": "from_key_val_list",
+                    "start_line": 341,
+                    "end_line": 367
+                },
+                {
+                    "name": "to_key_val_list",
+                    "start_line": 371,
+                    "end_line": 371
+                },
+                {
+                    "name": "to_key_val_list",
+                    "start_line": 373,
+                    "end_line": 375
+                },
+                {
+                    "name": "to_key_val_list",
+                    "start_line": 376,
+                    "end_line": 404
+                },
+                {
+                    "name": "parse_list_header",
+                    "start_line": 408,
+                    "end_line": 436
+                },
+                {
+                    "name": "parse_dict_header",
+                    "start_line": 440,
+                    "end_line": 471
+                },
+                {
+                    "name": "unquote_header_value",
+                    "start_line": 475,
+                    "end_line": 497
+                },
+                {
+                    "name": "dict_from_cookiejar",
+                    "start_line": 500,
+                    "end_line": 508
+                },
+                {
+                    "name": "add_dict_to_cookiejar",
+                    "start_line": 511,
+                    "end_line": 519
+                },
+                {
+                    "name": "get_encodings_from_content",
+                    "start_line": 522,
+                    "end_line": 544
+                },
+                {
+                    "name": "_parse_content_type_header",
+                    "start_line": 547,
+                    "end_line": 566
+                },
+                {
+                    "name": "get_encoding_from_headers",
+                    "start_line": 569,
+                    "end_line": 591
+                },
+                {
+                    "name": "stream_decode_response_unicode",
+                    "start_line": 594,
+                    "end_line": 610
+                },
+                {
+                    "name": "iter_slices",
+                    "start_line": 614,
+                    "end_line": 616
+                },
+                {
+                    "name": "iter_slices",
+                    "start_line": 618,
+                    "end_line": 620
+                },
+                {
+                    "name": "iter_slices",
+                    "start_line": 621,
+                    "end_line": 630
+                },
+                {
+                    "name": "get_unicode_from_response",
+                    "start_line": 633,
+                    "end_line": 671
+                },
+                {
+                    "name": "unquote_unreserved",
+                    "start_line": 680,
+                    "end_line": 701
+                },
+                {
+                    "name": "requote_uri",
+                    "start_line": 704,
+                    "end_line": 723
+                },
+                {
+                    "name": "address_in_network",
+                    "start_line": 726,
+                    "end_line": 738
+                },
+                {
+                    "name": "dotted_netmask",
+                    "start_line": 741,
+                    "end_line": 749
+                },
+                {
+                    "name": "is_ipv4_address",
+                    "start_line": 752,
+                    "end_line": 760
+                },
+                {
+                    "name": "is_valid_cidr",
+                    "start_line": 763,
+                    "end_line": 784
+                },
+                {
+                    "name": "set_environ",
+                    "start_line": 788,
+                    "end_line": 807
+                },
+                {
+                    "name": "should_bypass_proxies",
+                    "start_line": 810,
+                    "end_line": 870
+                },
+                {
+                    "name": "get_proxy",
+                    "start_line": 819,
+                    "end_line": 820
+                },
+                {
+                    "name": "get_environ_proxies",
+                    "start_line": 873,
+                    "end_line": 882
+                },
+                {
+                    "name": "select_proxy",
+                    "start_line": 885,
+                    "end_line": 908
+                },
+                {
+                    "name": "resolve_proxies",
+                    "start_line": 911,
+                    "end_line": 939
+                },
+                {
+                    "name": "default_user_agent",
+                    "start_line": 942,
+                    "end_line": 948
+                },
+                {
+                    "name": "default_headers",
+                    "start_line": 951,
+                    "end_line": 962
+                },
+                {
+                    "name": "parse_header_links",
+                    "start_line": 965,
+                    "end_line": 999
+                },
+                {
+                    "name": "guess_json_utf",
+                    "start_line": 1008,
+                    "end_line": 1037
+                },
+                {
+                    "name": "prepend_scheme_if_needed",
+                    "start_line": 1040,
+                    "end_line": 1067
+                },
+                {
+                    "name": "get_auth_from_url",
+                    "start_line": 1070,
+                    "end_line": 1084
+                },
+                {
+                    "name": "check_header_validity",
+                    "start_line": 1087,
+                    "end_line": 1095
+                },
+                {
+                    "name": "_validate_header_part",
+                    "start_line": 1098,
+                    "end_line": 1119
+                },
+                {
+                    "name": "urldefragauth",
+                    "start_line": 1122,
+                    "end_line": 1136
+                },
+                {
+                    "name": "rewind_body",
+                    "start_line": 1139,
+                    "end_line": 1155
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\_internal_utils.py",
+            "functions": [
+                {
+                    "name": "to_native_string",
+                    "start_line": 26,
+                    "end_line": 36
+                },
+                {
+                    "name": "unicode_is_ascii",
+                    "start_line": 39,
+                    "end_line": 51
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\_types.py",
+            "functions": [
+                {
+                    "name": "read",
+                    "start_line": 29,
+                    "end_line": 29
+                },
+                {
+                    "name": "has_read",
+                    "start_line": 32,
+                    "end_line": 34
+                },
+                {
+                    "name": "items",
+                    "start_line": 39,
+                    "end_line": 39
+                },
+                {
+                    "name": "is_prepared",
+                    "start_line": 47,
+                    "end_line": 52
+                }
+            ],
+            "classes": [
+                {
+                    "name": "SupportsRead",
+                    "start_line": 28,
+                    "end_line": 29
+                },
+                {
+                    "name": "SupportsItems",
+                    "start_line": 38,
+                    "end_line": 39
+                },
+                {
+                    "name": "_ValidatedRequest",
+                    "start_line": 69,
+                    "end_line": 79
+                },
+                {
+                    "name": "BaseRequestKwargs",
+                    "start_line": 157,
+                    "end_line": 168
+                },
+                {
+                    "name": "RequestKwargs",
+                    "start_line": 170,
+                    "end_line": 175
+                },
+                {
+                    "name": "GetKwargs",
+                    "start_line": 177,
+                    "end_line": 179
+                },
+                {
+                    "name": "PostKwargs",
+                    "start_line": 181,
+                    "end_line": 182
+                },
+                {
+                    "name": "DataKwargs",
+                    "start_line": 184,
+                    "end_line": 188
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\__init__.py",
+            "functions": [
+                {
+                    "name": "check_compatibility",
+                    "start_line": 60,
+                    "end_line": 96
+                },
+                {
+                    "name": "_check_cryptography",
+                    "start_line": 99,
+                    "end_line": 108
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\src\\requests\\__version__.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\compat.py",
+            "functions": [
+                {
+                    "name": "u",
+                    "start_line": 14,
+                    "end_line": 23
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\conftest.py",
+            "functions": [
+                {
+                    "name": "prepare_url",
+                    "start_line": 15,
+                    "end_line": 22
+                },
+                {
+                    "name": "inner",
+                    "start_line": 19,
+                    "end_line": 20
+                },
+                {
+                    "name": "clean_proxy_environ",
+                    "start_line": 26,
+                    "end_line": 31
+                },
+                {
+                    "name": "httpbin",
+                    "start_line": 35,
+                    "end_line": 36
+                },
+                {
+                    "name": "httpbin_secure",
+                    "start_line": 40,
+                    "end_line": 41
+                },
+                {
+                    "name": "nosan_server",
+                    "start_line": 45,
+                    "end_line": 67
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\test_adapters.py",
+            "functions": [
+                {
+                    "name": "test_request_url_handles_leading_path_separators",
+                    "start_line": 4,
+                    "end_line": 8
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\test_help.py",
+            "functions": [
+                {
+                    "name": "test_system_ssl",
+                    "start_line": 6,
+                    "end_line": 8
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 12,
+                    "end_line": 13
+                },
+                {
+                    "name": "test_idna_without_version_attribute",
+                    "start_line": 16,
+                    "end_line": 21
+                },
+                {
+                    "name": "test_idna_with_version_attribute",
+                    "start_line": 24,
+                    "end_line": 27
+                }
+            ],
+            "classes": [
+                {
+                    "name": "VersionedPackage",
+                    "start_line": 11,
+                    "end_line": 13
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\test_hooks.py",
+            "functions": [
+                {
+                    "name": "hook",
+                    "start_line": 6,
+                    "end_line": 7
+                },
+                {
+                    "name": "test_hooks",
+                    "start_line": 17,
+                    "end_line": 18
+                },
+                {
+                    "name": "test_default_hooks",
+                    "start_line": 21,
+                    "end_line": 22
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\test_lowlevel.py",
+            "functions": [
+                {
+                    "name": "echo_response_handler",
+                    "start_line": 12,
+                    "end_line": 21
+                },
+                {
+                    "name": "test_chunked_upload",
+                    "start_line": 24,
+                    "end_line": 36
+                },
+                {
+                    "name": "test_chunked_encoding_error",
+                    "start_line": 39,
+                    "end_line": 60
+                },
+                {
+                    "name": "incomplete_chunked_response_handler",
+                    "start_line": 42,
+                    "end_line": 51
+                },
+                {
+                    "name": "test_chunked_upload_uses_only_specified_host_header",
+                    "start_line": 63,
+                    "end_line": 78
+                },
+                {
+                    "name": "test_chunked_upload_doesnt_skip_host_header",
+                    "start_line": 81,
+                    "end_line": 96
+                },
+                {
+                    "name": "test_conflicting_content_lengths",
+                    "start_line": 99,
+                    "end_line": 124
+                },
+                {
+                    "name": "multiple_content_length_response_handler",
+                    "start_line": 104,
+                    "end_line": 115
+                },
+                {
+                    "name": "test_digestauth_401_count_reset_on_redirect",
+                    "start_line": 127,
+                    "end_line": 189
+                },
+                {
+                    "name": "digest_response_handler",
+                    "start_line": 152,
+                    "end_line": 174
+                },
+                {
+                    "name": "test_digestauth_401_only_sent_once",
+                    "start_line": 192,
+                    "end_line": 235
+                },
+                {
+                    "name": "digest_failed_response_handler",
+                    "start_line": 208,
+                    "end_line": 224
+                },
+                {
+                    "name": "test_digestauth_only_on_4xx",
+                    "start_line": 238,
+                    "end_line": 272
+                },
+                {
+                    "name": "digest_response_handler",
+                    "start_line": 251,
+                    "end_line": 261
+                },
+                {
+                    "name": "test_use_proxy_from_environment",
+                    "start_line": 290,
+                    "end_line": 305
+                },
+                {
+                    "name": "test_redirect_rfc1808_to_non_ascii_location",
+                    "start_line": 308,
+                    "end_line": 339
+                },
+                {
+                    "name": "redirect_resp_handler",
+                    "start_line": 313,
+                    "end_line": 325
+                },
+                {
+                    "name": "test_fragment_not_sent_with_request",
+                    "start_line": 342,
+                    "end_line": 361
+                },
+                {
+                    "name": "test_fragment_update_on_redirect",
+                    "start_line": 364,
+                    "end_line": 404
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 370,
+                    "end_line": 386
+                },
+                {
+                    "name": "test_json_decode_compatibility_for_alt_utf_encodings",
+                    "start_line": 407,
+                    "end_line": 428
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 409,
+                    "end_line": 415
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\test_packages.py",
+            "functions": [
+                {
+                    "name": "test_can_access_urllib3_attribute",
+                    "start_line": 4,
+                    "end_line": 5
+                },
+                {
+                    "name": "test_can_access_idna_attribute",
+                    "start_line": 8,
+                    "end_line": 9
+                },
+                {
+                    "name": "test_can_access_chardet_attribute",
+                    "start_line": 12,
+                    "end_line": 13
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\test_requests.py",
+            "functions": [
+                {
+                    "name": "test_entry_points",
+                    "start_line": 87,
+                    "end_line": 97
+                },
+                {
+                    "name": "test_invalid_url",
+                    "start_line": 111,
+                    "end_line": 113
+                },
+                {
+                    "name": "test_basic_building",
+                    "start_line": 115,
+                    "end_line": 122
+                },
+                {
+                    "name": "test_no_content_length",
+                    "start_line": 125,
+                    "end_line": 127
+                },
+                {
+                    "name": "test_no_body_content_length",
+                    "start_line": 130,
+                    "end_line": 132
+                },
+                {
+                    "name": "test_empty_content_length",
+                    "start_line": 135,
+                    "end_line": 137
+                },
+                {
+                    "name": "test_override_content_length",
+                    "start_line": 139,
+                    "end_line": 143
+                },
+                {
+                    "name": "test_path_is_not_double_encoded",
+                    "start_line": 145,
+                    "end_line": 148
+                },
+                {
+                    "name": "test_params_are_added_before_fragment",
+                    "start_line": 163,
+                    "end_line": 165
+                },
+                {
+                    "name": "test_params_original_order_is_preserved_by_default",
+                    "start_line": 167,
+                    "end_line": 176
+                },
+                {
+                    "name": "test_params_bytes_are_encoded",
+                    "start_line": 178,
+                    "end_line": 182
+                },
+                {
+                    "name": "test_binary_put",
+                    "start_line": 184,
+                    "end_line": 188
+                },
+                {
+                    "name": "test_whitespaces_are_removed_from_url",
+                    "start_line": 190,
+                    "end_line": 193
+                },
+                {
+                    "name": "test_mixed_case_scheme_acceptable",
+                    "start_line": 196,
+                    "end_line": 203
+                },
+                {
+                    "name": "test_HTTP_200_OK_GET_ALTERNATIVE",
+                    "start_line": 205,
+                    "end_line": 212
+                },
+                {
+                    "name": "test_HTTP_302_ALLOW_REDIRECT_GET",
+                    "start_line": 214,
+                    "end_line": 218
+                },
+                {
+                    "name": "test_redirect_history_no_self_reference",
+                    "start_line": 220,
+                    "end_line": 226
+                },
+                {
+                    "name": "test_HTTP_307_ALLOW_REDIRECT_POST",
+                    "start_line": 228,
+                    "end_line": 237
+                },
+                {
+                    "name": "test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE",
+                    "start_line": 239,
+                    "end_line": 249
+                },
+                {
+                    "name": "test_HTTP_302_TOO_MANY_REDIRECTS",
+                    "start_line": 251,
+                    "end_line": 260
+                },
+                {
+                    "name": "test_HTTP_302_TOO_MANY_REDIRECTS_WITH_PARAMS",
+                    "start_line": 262,
+                    "end_line": 275
+                },
+                {
+                    "name": "test_http_301_changes_post_to_get",
+                    "start_line": 277,
+                    "end_line": 282
+                },
+                {
+                    "name": "test_http_301_doesnt_change_head_to_get",
+                    "start_line": 284,
+                    "end_line": 290
+                },
+                {
+                    "name": "test_http_302_changes_post_to_get",
+                    "start_line": 292,
+                    "end_line": 297
+                },
+                {
+                    "name": "test_http_302_doesnt_change_head_to_get",
+                    "start_line": 299,
+                    "end_line": 304
+                },
+                {
+                    "name": "test_http_303_changes_post_to_get",
+                    "start_line": 306,
+                    "end_line": 311
+                },
+                {
+                    "name": "test_http_303_doesnt_change_head_to_get",
+                    "start_line": 313,
+                    "end_line": 318
+                },
+                {
+                    "name": "test_header_and_body_removal_on_redirect",
+                    "start_line": 320,
+                    "end_line": 335
+                },
+                {
+                    "name": "test_transfer_enc_removal_on_redirect",
+                    "start_line": 337,
+                    "end_line": 358
+                },
+                {
+                    "name": "test_fragment_maintained_on_redirect",
+                    "start_line": 360,
+                    "end_line": 366
+                },
+                {
+                    "name": "test_HTTP_200_OK_GET_WITH_PARAMS",
+                    "start_line": 368,
+                    "end_line": 374
+                },
+                {
+                    "name": "test_HTTP_200_OK_GET_WITH_MIXED_PARAMS",
+                    "start_line": 376,
+                    "end_line": 382
+                },
+                {
+                    "name": "test_set_cookie_on_301",
+                    "start_line": 384,
+                    "end_line": 388
+                },
+                {
+                    "name": "test_cookie_sent_on_redirect",
+                    "start_line": 390,
+                    "end_line": 394
+                },
+                {
+                    "name": "test_cookie_removed_on_expire",
+                    "start_line": 396,
+                    "end_line": 404
+                },
+                {
+                    "name": "test_cookie_quote_wrapped",
+                    "start_line": 406,
+                    "end_line": 409
+                },
+                {
+                    "name": "test_cookie_persists_via_api",
+                    "start_line": 411,
+                    "end_line": 415
+                },
+                {
+                    "name": "test_request_cookie_overrides_session_cookie",
+                    "start_line": 417,
+                    "end_line": 423
+                },
+                {
+                    "name": "test_request_cookies_not_persisted",
+                    "start_line": 425,
+                    "end_line": 429
+                },
+                {
+                    "name": "test_generic_cookiejar_works",
+                    "start_line": 431,
+                    "end_line": 440
+                },
+                {
+                    "name": "test_param_cookiejar_works",
+                    "start_line": 442,
+                    "end_line": 448
+                },
+                {
+                    "name": "test_cookielib_cookiejar_on_redirect",
+                    "start_line": 450,
+                    "end_line": 480
+                },
+                {
+                    "name": "test_requests_in_history_are_not_overridden",
+                    "start_line": 482,
+                    "end_line": 486
+                },
+                {
+                    "name": "test_history_is_always_a_list",
+                    "start_line": 488,
+                    "end_line": 494
+                },
+                {
+                    "name": "test_headers_on_session_with_None_are_not_sent",
+                    "start_line": 496,
+                    "end_line": 502
+                },
+                {
+                    "name": "test_headers_preserve_order",
+                    "start_line": 504,
+                    "end_line": 522
+                },
+                {
+                    "name": "test_user_agent_transfers",
+                    "start_line": 525,
+                    "end_line": 529
+                },
+                {
+                    "name": "test_HTTP_200_OK_HEAD",
+                    "start_line": 531,
+                    "end_line": 533
+                },
+                {
+                    "name": "test_HTTP_200_OK_PUT",
+                    "start_line": 535,
+                    "end_line": 537
+                },
+                {
+                    "name": "test_BASICAUTH_TUPLE_HTTP_200_OK_GET",
+                    "start_line": 539,
+                    "end_line": 552
+                },
+                {
+                    "name": "test_set_basicauth",
+                    "start_line": 563,
+                    "end_line": 570
+                },
+                {
+                    "name": "test_basicauth_encodes_byte_strings",
+                    "start_line": 572,
+                    "end_line": 580
+                },
+                {
+                    "name": "test_errors",
+                    "start_line": 593,
+                    "end_line": 595
+                },
+                {
+                    "name": "test_proxy_error",
+                    "start_line": 597,
+                    "end_line": 602
+                },
+                {
+                    "name": "test_proxy_error_on_bad_url",
+                    "start_line": 604,
+                    "end_line": 615
+                },
+                {
+                    "name": "test_respect_proxy_env_on_send_self_prepared_request",
+                    "start_line": 617,
+                    "end_line": 622
+                },
+                {
+                    "name": "test_respect_proxy_env_on_send_session_prepared_request",
+                    "start_line": 624,
+                    "end_line": 630
+                },
+                {
+                    "name": "test_respect_proxy_env_on_send_with_redirects",
+                    "start_line": 632,
+                    "end_line": 639
+                },
+                {
+                    "name": "test_respect_proxy_env_on_get",
+                    "start_line": 641,
+                    "end_line": 645
+                },
+                {
+                    "name": "test_respect_proxy_env_on_request",
+                    "start_line": 647,
+                    "end_line": 651
+                },
+                {
+                    "name": "test_proxy_authorization_preserved_on_request",
+                    "start_line": 653,
+                    "end_line": 660
+                },
+                {
+                    "name": "test_proxy_authorization_not_appended_to_https_request",
+                    "start_line": 669,
+                    "end_line": 681
+                },
+                {
+                    "name": "test_basicauth_with_netrc",
+                    "start_line": 683,
+                    "end_line": 716
+                },
+                {
+                    "name": "get_netrc_auth_mock",
+                    "start_line": 692,
+                    "end_line": 693
+                },
+                {
+                    "name": "test_basicauth_with_netrc_leak",
+                    "start_line": 718,
+                    "end_line": 746
+                },
+                {
+                    "name": "test_DIGEST_HTTP_200_OK_GET",
+                    "start_line": 748,
+                    "end_line": 763
+                },
+                {
+                    "name": "test_DIGEST_AUTH_RETURNS_COOKIE",
+                    "start_line": 765,
+                    "end_line": 773
+                },
+                {
+                    "name": "test_DIGEST_AUTH_SETS_SESSION_COOKIES",
+                    "start_line": 775,
+                    "end_line": 781
+                },
+                {
+                    "name": "test_DIGEST_STREAM",
+                    "start_line": 783,
+                    "end_line": 792
+                },
+                {
+                    "name": "test_DIGESTAUTH_WRONG_HTTP_401_GET",
+                    "start_line": 794,
+                    "end_line": 808
+                },
+                {
+                    "name": "test_DIGESTAUTH_QUOTES_QOP_VALUE",
+                    "start_line": 810,
+                    "end_line": 816
+                },
+                {
+                    "name": "test_POSTBIN_GET_POST_FILES",
+                    "start_line": 818,
+                    "end_line": 833
+                },
+                {
+                    "name": "test_invalid_files_input",
+                    "start_line": 835,
+                    "end_line": 839
+                },
+                {
+                    "name": "test_POSTBIN_SEEKED_OBJECT_WITH_NO_ITER",
+                    "start_line": 841,
+                    "end_line": 880
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 843,
+                    "end_line": 846
+                },
+                {
+                    "name": "__len__",
+                    "start_line": 848,
+                    "end_line": 849
+                },
+                {
+                    "name": "read",
+                    "start_line": 851,
+                    "end_line": 858
+                },
+                {
+                    "name": "tell",
+                    "start_line": 860,
+                    "end_line": 861
+                },
+                {
+                    "name": "seek",
+                    "start_line": 863,
+                    "end_line": 869
+                },
+                {
+                    "name": "test_POSTBIN_GET_POST_FILES_WITH_DATA",
+                    "start_line": 882,
+                    "end_line": 897
+                },
+                {
+                    "name": "test_post_with_custom_mapping",
+                    "start_line": 899,
+                    "end_line": 922
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 901,
+                    "end_line": 902
+                },
+                {
+                    "name": "__delitem__",
+                    "start_line": 904,
+                    "end_line": 905
+                },
+                {
+                    "name": "__getitem__",
+                    "start_line": 907,
+                    "end_line": 908
+                },
+                {
+                    "name": "__setitem__",
+                    "start_line": 910,
+                    "end_line": 911
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 913,
+                    "end_line": 914
+                },
+                {
+                    "name": "__len__",
+                    "start_line": 916,
+                    "end_line": 917
+                },
+                {
+                    "name": "test_conflicting_post_params",
+                    "start_line": 924,
+                    "end_line": 928
+                },
+                {
+                    "name": "test_request_ok_set",
+                    "start_line": 930,
+                    "end_line": 932
+                },
+                {
+                    "name": "test_status_raising",
+                    "start_line": 934,
+                    "end_line": 940
+                },
+                {
+                    "name": "test_decompress_gzip",
+                    "start_line": 942,
+                    "end_line": 944
+                },
+                {
+                    "name": "test_unicode_get",
+                    "start_line": 956,
+                    "end_line": 957
+                },
+                {
+                    "name": "test_unicode_header_name",
+                    "start_line": 959,
+                    "end_line": 964
+                },
+                {
+                    "name": "test_pyopenssl_redirect",
+                    "start_line": 966,
+                    "end_line": 967
+                },
+                {
+                    "name": "test_invalid_ca_certificate_path",
+                    "start_line": 969,
+                    "end_line": 976
+                },
+                {
+                    "name": "test_invalid_ssl_certificate_files",
+                    "start_line": 978,
+                    "end_line": 991
+                },
+                {
+                    "name": "test_env_cert_bundles",
+                    "start_line": 1018,
+                    "end_line": 1024
+                },
+                {
+                    "name": "test_http_with_certificate",
+                    "start_line": 1026,
+                    "end_line": 1028
+                },
+                {
+                    "name": "test_https_warnings",
+                    "start_line": 1034,
+                    "end_line": 1057
+                },
+                {
+                    "name": "test_certificate_failure",
+                    "start_line": 1059,
+                    "end_line": 1066
+                },
+                {
+                    "name": "test_urlencoded_get_query_multivalued_param",
+                    "start_line": 1068,
+                    "end_line": 1071
+                },
+                {
+                    "name": "test_form_encoded_post_query_multivalued_element",
+                    "start_line": 1073,
+                    "end_line": 1078
+                },
+                {
+                    "name": "test_different_encodings_dont_break_post",
+                    "start_line": 1080,
+                    "end_line": 1088
+                },
+                {
+                    "name": "test_post_named_tempfile",
+                    "start_line": 1090,
+                    "end_line": 1099
+                },
+                {
+                    "name": "test_post_getattr_proxy_read_only",
+                    "start_line": 1101,
+                    "end_line": 1114
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 1104,
+                    "end_line": 1105
+                },
+                {
+                    "name": "__getattr__",
+                    "start_line": 1107,
+                    "end_line": 1110
+                },
+                {
+                    "name": "test_unicode_multipart_post",
+                    "start_line": 1125,
+                    "end_line": 1132
+                },
+                {
+                    "name": "test_unicode_multipart_post_fieldnames",
+                    "start_line": 1134,
+                    "end_line": 1146
+                },
+                {
+                    "name": "test_unicode_method_name",
+                    "start_line": 1148,
+                    "end_line": 1156
+                },
+                {
+                    "name": "test_unicode_method_name_with_request_object",
+                    "start_line": 1158,
+                    "end_line": 1168
+                },
+                {
+                    "name": "test_non_prepared_request_error",
+                    "start_line": 1170,
+                    "end_line": 1176
+                },
+                {
+                    "name": "test_custom_content_type",
+                    "start_line": 1178,
+                    "end_line": 1188
+                },
+                {
+                    "name": "test_hook_receives_request_arguments",
+                    "start_line": 1190,
+                    "end_line": 1198
+                },
+                {
+                    "name": "hook",
+                    "start_line": 1191,
+                    "end_line": 1193
+                },
+                {
+                    "name": "test_session_hooks_are_used_with_no_request_hooks",
+                    "start_line": 1200,
+                    "end_line": 1209
+                },
+                {
+                    "name": "hook",
+                    "start_line": 1201,
+                    "end_line": 1202
+                },
+                {
+                    "name": "test_session_hooks_are_overridden_by_request_hooks",
+                    "start_line": 1211,
+                    "end_line": 1223
+                },
+                {
+                    "name": "hook1",
+                    "start_line": 1212,
+                    "end_line": 1213
+                },
+                {
+                    "name": "hook2",
+                    "start_line": 1215,
+                    "end_line": 1216
+                },
+                {
+                    "name": "test_prepared_request_hook",
+                    "start_line": 1225,
+                    "end_line": 1237
+                },
+                {
+                    "name": "hook",
+                    "start_line": 1226,
+                    "end_line": 1228
+                },
+                {
+                    "name": "test_prepared_from_session",
+                    "start_line": 1239,
+                    "end_line": 1254
+                },
+                {
+                    "name": "__call__",
+                    "start_line": 1241,
+                    "end_line": 1243
+                },
+                {
+                    "name": "test_prepare_request_with_bytestring_url",
+                    "start_line": 1256,
+                    "end_line": 1260
+                },
+                {
+                    "name": "test_request_with_bytestring_host",
+                    "start_line": 1262,
+                    "end_line": 1270
+                },
+                {
+                    "name": "test_links",
+                    "start_line": 1272,
+                    "end_line": 1296
+                },
+                {
+                    "name": "test_cookie_parameters",
+                    "start_line": 1298,
+                    "end_line": 1314
+                },
+                {
+                    "name": "test_cookie_as_dict_keeps_len",
+                    "start_line": 1316,
+                    "end_line": 1334
+                },
+                {
+                    "name": "test_cookie_as_dict_keeps_items",
+                    "start_line": 1336,
+                    "end_line": 1353
+                },
+                {
+                    "name": "test_cookie_as_dict_keys",
+                    "start_line": 1355,
+                    "end_line": 1369
+                },
+                {
+                    "name": "test_cookie_as_dict_values",
+                    "start_line": 1371,
+                    "end_line": 1385
+                },
+                {
+                    "name": "test_cookie_as_dict_items",
+                    "start_line": 1387,
+                    "end_line": 1401
+                },
+                {
+                    "name": "test_cookie_duplicate_names_different_domains",
+                    "start_line": 1403,
+                    "end_line": 1422
+                },
+                {
+                    "name": "test_cookie_duplicate_names_raises_cookie_conflict_error",
+                    "start_line": 1424,
+                    "end_line": 1433
+                },
+                {
+                    "name": "test_cookie_policy_copy",
+                    "start_line": 1435,
+                    "end_line": 1441
+                },
+                {
+                    "name": "test_time_elapsed_blank",
+                    "start_line": 1443,
+                    "end_line": 1449
+                },
+                {
+                    "name": "test_empty_response_has_content_none",
+                    "start_line": 1451,
+                    "end_line": 1453
+                },
+                {
+                    "name": "test_response_is_iterable",
+                    "start_line": 1455,
+                    "end_line": 1466
+                },
+                {
+                    "name": "read_mock",
+                    "start_line": 1460,
+                    "end_line": 1461
+                },
+                {
+                    "name": "test_response_decode_unicode",
+                    "start_line": 1468,
+                    "end_line": 1485
+                },
+                {
+                    "name": "test_response_reason_unicode",
+                    "start_line": 1487,
+                    "end_line": 1494
+                },
+                {
+                    "name": "test_response_reason_unicode_fallback",
+                    "start_line": 1496,
+                    "end_line": 1506
+                },
+                {
+                    "name": "test_response_chunk_size_type",
+                    "start_line": 1508,
+                    "end_line": 1525
+                },
+                {
+                    "name": "test_iter_content_wraps_exceptions",
+                    "start_line": 1536,
+                    "end_line": 1544
+                },
+                {
+                    "name": "test_request_and_response_are_pickleable",
+                    "start_line": 1546,
+                    "end_line": 1556
+                },
+                {
+                    "name": "test_prepared_request_is_pickleable",
+                    "start_line": 1558,
+                    "end_line": 1570
+                },
+                {
+                    "name": "test_prepared_request_with_file_is_pickleable",
+                    "start_line": 1572,
+                    "end_line": 1586
+                },
+                {
+                    "name": "test_prepared_request_with_hook_is_pickleable",
+                    "start_line": 1588,
+                    "end_line": 1602
+                },
+                {
+                    "name": "test_cannot_send_unprepared_requests",
+                    "start_line": 1604,
+                    "end_line": 1607
+                },
+                {
+                    "name": "test_http_error",
+                    "start_line": 1609,
+                    "end_line": 1617
+                },
+                {
+                    "name": "test_session_pickling",
+                    "start_line": 1619,
+                    "end_line": 1627
+                },
+                {
+                    "name": "test_fixes_1329",
+                    "start_line": 1629,
+                    "end_line": 1638
+                },
+                {
+                    "name": "test_uppercase_scheme_redirect",
+                    "start_line": 1640,
+                    "end_line": 1645
+                },
+                {
+                    "name": "test_transport_adapter_ordering",
+                    "start_line": 1647,
+                    "end_line": 1683
+                },
+                {
+                    "name": "test_session_get_adapter_prefix_matching",
+                    "start_line": 1685,
+                    "end_line": 1707
+                },
+                {
+                    "name": "test_session_get_adapter_prefix_matching_mixed_case",
+                    "start_line": 1709,
+                    "end_line": 1717
+                },
+                {
+                    "name": "test_session_get_adapter_prefix_matching_is_case_insensitive",
+                    "start_line": 1719,
+                    "end_line": 1729
+                },
+                {
+                    "name": "test_session_get_adapter_prefix_with_trailing_slash",
+                    "start_line": 1731,
+                    "end_line": 1742
+                },
+                {
+                    "name": "test_session_get_adapter_prefix_without_trailing_slash",
+                    "start_line": 1744,
+                    "end_line": 1755
+                },
+                {
+                    "name": "test_header_remove_is_case_insensitive",
+                    "start_line": 1757,
+                    "end_line": 1762
+                },
+                {
+                    "name": "test_params_are_merged_case_sensitive",
+                    "start_line": 1764,
+                    "end_line": 1768
+                },
+                {
+                    "name": "test_long_authinfo_in_url",
+                    "start_line": 1770,
+                    "end_line": 1777
+                },
+                {
+                    "name": "test_header_keys_are_native",
+                    "start_line": 1779,
+                    "end_line": 1787
+                },
+                {
+                    "name": "test_header_validation",
+                    "start_line": 1789,
+                    "end_line": 1799
+                },
+                {
+                    "name": "test_header_value_not_str",
+                    "start_line": 1809,
+                    "end_line": 1815
+                },
+                {
+                    "name": "test_header_no_return_chars",
+                    "start_line": 1835,
+                    "end_line": 1840
+                },
+                {
+                    "name": "test_header_no_leading_space",
+                    "start_line": 1854,
+                    "end_line": 1859
+                },
+                {
+                    "name": "test_header_with_subclass_types",
+                    "start_line": 1861,
+                    "end_line": 1884
+                },
+                {
+                    "name": "test_can_send_objects_with_files",
+                    "start_line": 1887,
+                    "end_line": 1892
+                },
+                {
+                    "name": "test_can_send_file_object_with_non_string_filename",
+                    "start_line": 1894,
+                    "end_line": 1900
+                },
+                {
+                    "name": "test_autoset_header_values_are_native",
+                    "start_line": 1902,
+                    "end_line": 1908
+                },
+                {
+                    "name": "test_nonhttp_schemes_dont_check_URLs",
+                    "start_line": 1910,
+                    "end_line": 1919
+                },
+                {
+                    "name": "test_auth_is_stripped_on_http_downgrade",
+                    "start_line": 1921,
+                    "end_line": 1931
+                },
+                {
+                    "name": "test_auth_is_retained_for_redirect_on_host",
+                    "start_line": 1933,
+                    "end_line": 1938
+                },
+                {
+                    "name": "test_should_strip_auth_host_change",
+                    "start_line": 1940,
+                    "end_line": 1944
+                },
+                {
+                    "name": "test_should_strip_auth_http_downgrade",
+                    "start_line": 1946,
+                    "end_line": 1948
+                },
+                {
+                    "name": "test_should_strip_auth_https_upgrade",
+                    "start_line": 1950,
+                    "end_line": 1967
+                },
+                {
+                    "name": "test_should_strip_auth_port_change",
+                    "start_line": 1969,
+                    "end_line": 1973
+                },
+                {
+                    "name": "test_should_strip_auth_default_port",
+                    "start_line": 1984,
+                    "end_line": 1986
+                },
+                {
+                    "name": "test_manual_redirect_with_partial_body_read",
+                    "start_line": 1988,
+                    "end_line": 2005
+                },
+                {
+                    "name": "test_prepare_body_position_non_stream",
+                    "start_line": 2007,
+                    "end_line": 2010
+                },
+                {
+                    "name": "test_rewind_body",
+                    "start_line": 2012,
+                    "end_line": 2023
+                },
+                {
+                    "name": "test_rewind_partially_read_body",
+                    "start_line": 2025,
+                    "end_line": 2037
+                },
+                {
+                    "name": "test_rewind_body_no_seek",
+                    "start_line": 2039,
+                    "end_line": 2057
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 2041,
+                    "end_line": 2042
+                },
+                {
+                    "name": "tell",
+                    "start_line": 2044,
+                    "end_line": 2045
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 2047,
+                    "end_line": 2048
+                },
+                {
+                    "name": "test_rewind_body_failed_seek",
+                    "start_line": 2059,
+                    "end_line": 2080
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 2061,
+                    "end_line": 2062
+                },
+                {
+                    "name": "tell",
+                    "start_line": 2064,
+                    "end_line": 2065
+                },
+                {
+                    "name": "seek",
+                    "start_line": 2067,
+                    "end_line": 2068
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 2070,
+                    "end_line": 2071
+                },
+                {
+                    "name": "test_rewind_body_failed_tell",
+                    "start_line": 2082,
+                    "end_line": 2100
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 2084,
+                    "end_line": 2085
+                },
+                {
+                    "name": "tell",
+                    "start_line": 2087,
+                    "end_line": 2088
+                },
+                {
+                    "name": "__iter__",
+                    "start_line": 2090,
+                    "end_line": 2091
+                },
+                {
+                    "name": "test_getattr_proxy_stream_follows_redirect",
+                    "start_line": 2102,
+                    "end_line": 2115
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 2106,
+                    "end_line": 2107
+                },
+                {
+                    "name": "__getattr__",
+                    "start_line": 2109,
+                    "end_line": 2110
+                },
+                {
+                    "name": "_patch_adapter_gzipped_redirect",
+                    "start_line": 2117,
+                    "end_line": 2129
+                },
+                {
+                    "name": "build_response",
+                    "start_line": 2122,
+                    "end_line": 2127
+                },
+                {
+                    "name": "test_redirect_with_wrong_gzipped_header",
+                    "start_line": 2131,
+                    "end_line": 2135
+                },
+                {
+                    "name": "test_basic_auth_str_is_always_native",
+                    "start_line": 2148,
+                    "end_line": 2151
+                },
+                {
+                    "name": "test_requests_history_is_saved",
+                    "start_line": 2153,
+                    "end_line": 2159
+                },
+                {
+                    "name": "test_json_param_post_content_type_works",
+                    "start_line": 2161,
+                    "end_line": 2165
+                },
+                {
+                    "name": "test_json_param_post_should_not_override_data_param",
+                    "start_line": 2167,
+                    "end_line": 2175
+                },
+                {
+                    "name": "test_response_iter_lines",
+                    "start_line": 2177,
+                    "end_line": 2183
+                },
+                {
+                    "name": "test_response_context_manager",
+                    "start_line": 2185,
+                    "end_line": 2189
+                },
+                {
+                    "name": "test_unconsumed_session_response_closes_connection",
+                    "start_line": 2191,
+                    "end_line": 2198
+                },
+                {
+                    "name": "test_response_iter_lines_reentrant",
+                    "start_line": 2201,
+                    "end_line": 2207
+                },
+                {
+                    "name": "test_session_close_proxy_clear",
+                    "start_line": 2209,
+                    "end_line": 2218
+                },
+                {
+                    "name": "test_proxy_auth",
+                    "start_line": 2220,
+                    "end_line": 2223
+                },
+                {
+                    "name": "test_proxy_auth_empty_pass",
+                    "start_line": 2225,
+                    "end_line": 2228
+                },
+                {
+                    "name": "test_response_json_when_content_is_None",
+                    "start_line": 2230,
+                    "end_line": 2239
+                },
+                {
+                    "name": "test_response_without_release_conn",
+                    "start_line": 2241,
+                    "end_line": 2249
+                },
+                {
+                    "name": "test_empty_stream_with_auth_does_not_set_content_length_header",
+                    "start_line": 2251,
+                    "end_line": 2261
+                },
+                {
+                    "name": "test_stream_with_auth_does_not_set_transfer_encoding_header",
+                    "start_line": 2263,
+                    "end_line": 2273
+                },
+                {
+                    "name": "test_chunked_upload_does_not_set_content_length_header",
+                    "start_line": 2275,
+                    "end_line": 2284
+                },
+                {
+                    "name": "test_custom_redirect_mixin",
+                    "start_line": 2286,
+                    "end_line": 2328
+                },
+                {
+                    "name": "get_redirect_target",
+                    "start_line": 2310,
+                    "end_line": 2318
+                },
+                {
+                    "name": "test_init",
+                    "start_line": 2340,
+                    "end_line": 2343
+                },
+                {
+                    "name": "test_docstring_example",
+                    "start_line": 2345,
+                    "end_line": 2349
+                },
+                {
+                    "name": "test_len",
+                    "start_line": 2351,
+                    "end_line": 2354
+                },
+                {
+                    "name": "test_getitem",
+                    "start_line": 2356,
+                    "end_line": 2359
+                },
+                {
+                    "name": "test_fixes_649",
+                    "start_line": 2361,
+                    "end_line": 2370
+                },
+                {
+                    "name": "test_delitem",
+                    "start_line": 2372,
+                    "end_line": 2377
+                },
+                {
+                    "name": "test_contains",
+                    "start_line": 2379,
+                    "end_line": 2386
+                },
+                {
+                    "name": "test_get",
+                    "start_line": 2388,
+                    "end_line": 2395
+                },
+                {
+                    "name": "test_update",
+                    "start_line": 2397,
+                    "end_line": 2406
+                },
+                {
+                    "name": "test_update_retains_unchanged",
+                    "start_line": 2408,
+                    "end_line": 2411
+                },
+                {
+                    "name": "test_iter",
+                    "start_line": 2413,
+                    "end_line": 2416
+                },
+                {
+                    "name": "test_equality",
+                    "start_line": 2418,
+                    "end_line": 2425
+                },
+                {
+                    "name": "test_setdefault",
+                    "start_line": 2427,
+                    "end_line": 2430
+                },
+                {
+                    "name": "test_lower_items",
+                    "start_line": 2432,
+                    "end_line": 2441
+                },
+                {
+                    "name": "test_preserve_key_case",
+                    "start_line": 2443,
+                    "end_line": 2453
+                },
+                {
+                    "name": "test_preserve_last_key_case",
+                    "start_line": 2455,
+                    "end_line": 2467
+                },
+                {
+                    "name": "test_copy",
+                    "start_line": 2469,
+                    "end_line": 2479
+                },
+                {
+                    "name": "test_expires_valid_str",
+                    "start_line": 2485,
+                    "end_line": 2491
+                },
+                {
+                    "name": "test_expires_invalid_int",
+                    "start_line": 2500,
+                    "end_line": 2505
+                },
+                {
+                    "name": "test_expires_none",
+                    "start_line": 2507,
+                    "end_line": 2513
+                },
+                {
+                    "name": "test_max_age_valid_int",
+                    "start_line": 2519,
+                    "end_line": 2525
+                },
+                {
+                    "name": "test_max_age_invalid_str",
+                    "start_line": 2527,
+                    "end_line": 2533
+                },
+                {
+                    "name": "test_stream_timeout",
+                    "start_line": 2537,
+                    "end_line": 2541
+                },
+                {
+                    "name": "test_invalid_timeout",
+                    "start_line": 2550,
+                    "end_line": 2553
+                },
+                {
+                    "name": "test_none_timeout",
+                    "start_line": 2556,
+                    "end_line": 2566
+                },
+                {
+                    "name": "test_read_timeout",
+                    "start_line": 2571,
+                    "end_line": 2576
+                },
+                {
+                    "name": "test_connect_timeout",
+                    "start_line": 2581,
+                    "end_line": 2587
+                },
+                {
+                    "name": "test_total_timeout_connect",
+                    "start_line": 2592,
+                    "end_line": 2597
+                },
+                {
+                    "name": "test_encoded_methods",
+                    "start_line": 2599,
+                    "end_line": 2602
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 2609,
+                    "end_line": 2614
+                },
+                {
+                    "name": "send",
+                    "start_line": 2616,
+                    "end_line": 2618
+                },
+                {
+                    "name": "build_response",
+                    "start_line": 2620,
+                    "end_line": 2633
+                },
+                {
+                    "name": "_build_raw",
+                    "start_line": 2635,
+                    "end_line": 2638
+                },
+                {
+                    "name": "test_json_encodes_as_bytes",
+                    "start_line": 2641,
+                    "end_line": 2646
+                },
+                {
+                    "name": "test_requests_are_updated_each_time",
+                    "start_line": 2649,
+                    "end_line": 2667
+                },
+                {
+                    "name": "test_proxy_env_vars_override_default",
+                    "start_line": 2679,
+                    "end_line": 2689
+                },
+                {
+                    "name": "test_data_argument_accepts_tuples",
+                    "start_line": 2700,
+                    "end_line": 2708
+                },
+                {
+                    "name": "test_prepared_copy",
+                    "start_line": 2731,
+                    "end_line": 2737
+                },
+                {
+                    "name": "test_urllib3_retries",
+                    "start_line": 2740,
+                    "end_line": 2747
+                },
+                {
+                    "name": "test_urllib3_pool_connection_closed",
+                    "start_line": 2750,
+                    "end_line": 2757
+                },
+                {
+                    "name": "test_preparing_url",
+                    "start_line": 2792,
+                    "end_line": 2802
+                },
+                {
+                    "name": "normalize_percent_encode",
+                    "start_line": 2793,
+                    "end_line": 2798
+                },
+                {
+                    "name": "test_preparing_bad_url",
+                    "start_line": 2814,
+                    "end_line": 2817
+                },
+                {
+                    "name": "test_redirecting_to_bad_url",
+                    "start_line": 2820,
+                    "end_line": 2822
+                },
+                {
+                    "name": "test_url_mutation",
+                    "start_line": 2849,
+                    "end_line": 2858
+                },
+                {
+                    "name": "test_parameters_for_nonstandard_schemes",
+                    "start_line": 2885,
+                    "end_line": 2892
+                },
+                {
+                    "name": "test_post_json_nan",
+                    "start_line": 2894,
+                    "end_line": 2897
+                },
+                {
+                    "name": "test_json_decode_compatibility",
+                    "start_line": 2899,
+                    "end_line": 2905
+                },
+                {
+                    "name": "test_json_decode_persists_doc_attr",
+                    "start_line": 2907,
+                    "end_line": 2911
+                },
+                {
+                    "name": "test_status_code_425",
+                    "start_line": 2913,
+                    "end_line": 2926
+                },
+                {
+                    "name": "test_different_connection_pool_for_tls_settings_verify_True",
+                    "start_line": 2928,
+                    "end_line": 2957
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 2929,
+                    "end_line": 2935
+                },
+                {
+                    "name": "test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert",
+                    "start_line": 2959,
+                    "end_line": 2990
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 2962,
+                    "end_line": 2968
+                },
+                {
+                    "name": "test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert",
+                    "start_line": 2992,
+                    "end_line": 3022
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 2995,
+                    "end_line": 3001
+                },
+                {
+                    "name": "test_different_connection_pool_for_mtls_settings",
+                    "start_line": 3024,
+                    "end_line": 3061
+                },
+                {
+                    "name": "response_handler",
+                    "start_line": 3027,
+                    "end_line": 3035
+                },
+                {
+                    "name": "test_content_length_for_bytes_data",
+                    "start_line": 3064,
+                    "end_line": 3071
+                },
+                {
+                    "name": "test_content_length_for_string_data_counts_bytes",
+                    "start_line": 3078,
+                    "end_line": 3084
+                },
+                {
+                    "name": "test_json_decode_errors_are_serializable_deserializable",
+                    "start_line": 3087,
+                    "end_line": 3094
+                }
+            ],
+            "classes": [
+                {
+                    "name": "TestRequests",
+                    "start_line": 84,
+                    "end_line": 2328
+                },
+                {
+                    "name": "TestStream",
+                    "start_line": 842,
+                    "end_line": 869
+                },
+                {
+                    "name": "CustomMapping",
+                    "start_line": 900,
+                    "end_line": 917
+                },
+                {
+                    "name": "ReadProxy",
+                    "start_line": 1103,
+                    "end_line": 1110
+                },
+                {
+                    "name": "DummyAuth",
+                    "start_line": 1240,
+                    "end_line": 1243
+                },
+                {
+                    "name": "MyCookiePolicy",
+                    "start_line": 1436,
+                    "end_line": 1437
+                },
+                {
+                    "name": "MyString",
+                    "start_line": 1867,
+                    "end_line": 1868
+                },
+                {
+                    "name": "MyBytes",
+                    "start_line": 1870,
+                    "end_line": 1871
+                },
+                {
+                    "name": "BadFileObj",
+                    "start_line": 2040,
+                    "end_line": 2048
+                },
+                {
+                    "name": "BadFileObj",
+                    "start_line": 2060,
+                    "end_line": 2071
+                },
+                {
+                    "name": "BadFileObj",
+                    "start_line": 2083,
+                    "end_line": 2091
+                },
+                {
+                    "name": "AttrProxy",
+                    "start_line": 2105,
+                    "end_line": 2110
+                },
+                {
+                    "name": "CustomRedirectSession",
+                    "start_line": 2309,
+                    "end_line": 2318
+                },
+                {
+                    "name": "TestCaseInsensitiveDict",
+                    "start_line": 2331,
+                    "end_line": 2479
+                },
+                {
+                    "name": "TestMorselToCookieExpires",
+                    "start_line": 2482,
+                    "end_line": 2513
+                },
+                {
+                    "name": "TestMorselToCookieMaxAge",
+                    "start_line": 2516,
+                    "end_line": 2533
+                },
+                {
+                    "name": "TestTimeout",
+                    "start_line": 2536,
+                    "end_line": 2602
+                },
+                {
+                    "name": "RedirectSession",
+                    "start_line": 2608,
+                    "end_line": 2638
+                },
+                {
+                    "name": "TestPreparingURLs",
+                    "start_line": 2760,
+                    "end_line": 3061
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\test_structures.py",
+            "functions": [
+                {
+                    "name": "setup",
+                    "start_line": 8,
+                    "end_line": 11
+                },
+                {
+                    "name": "test_list",
+                    "start_line": 13,
+                    "end_line": 14
+                },
+                {
+                    "name": "test_getitem",
+                    "start_line": 21,
+                    "end_line": 22
+                },
+                {
+                    "name": "test_delitem",
+                    "start_line": 25,
+                    "end_line": 27
+                },
+                {
+                    "name": "test_lower_items",
+                    "start_line": 29,
+                    "end_line": 32
+                },
+                {
+                    "name": "test_repr",
+                    "start_line": 34,
+                    "end_line": 35
+                },
+                {
+                    "name": "test_copy",
+                    "start_line": 37,
+                    "end_line": 40
+                },
+                {
+                    "name": "test_instance_equality",
+                    "start_line": 50,
+                    "end_line": 51
+                },
+                {
+                    "name": "setup",
+                    "start_line": 56,
+                    "end_line": 59
+                },
+                {
+                    "name": "test_repr",
+                    "start_line": 61,
+                    "end_line": 62
+                },
+                {
+                    "name": "test_getitem",
+                    "start_line": 73,
+                    "end_line": 74
+                },
+                {
+                    "name": "test_get",
+                    "start_line": 77,
+                    "end_line": 78
+                },
+                {
+                    "name": "test_hasattr",
+                    "start_line": 80,
+                    "end_line": 82
+                },
+                {
+                    "name": "test_getattr",
+                    "start_line": 84,
+                    "end_line": 87
+                },
+                {
+                    "name": "test_getattr_default",
+                    "start_line": 90,
+                    "end_line": 91
+                }
+            ],
+            "classes": [
+                {
+                    "name": "TestCaseInsensitiveDict",
+                    "start_line": 6,
+                    "end_line": 51
+                },
+                {
+                    "name": "TestLookupDict",
+                    "start_line": 54,
+                    "end_line": 91
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\test_testserver.py",
+            "functions": [
+                {
+                    "name": "test_basic",
+                    "start_line": 12,
+                    "end_line": 28
+                },
+                {
+                    "name": "handler",
+                    "start_line": 17,
+                    "end_line": 20
+                },
+                {
+                    "name": "test_server_closes",
+                    "start_line": 30,
+                    "end_line": 40
+                },
+                {
+                    "name": "test_text_response",
+                    "start_line": 42,
+                    "end_line": 53
+                },
+                {
+                    "name": "test_basic_response",
+                    "start_line": 55,
+                    "end_line": 61
+                },
+                {
+                    "name": "test_basic_waiting_server",
+                    "start_line": 63,
+                    "end_line": 76
+                },
+                {
+                    "name": "test_multiple_requests",
+                    "start_line": 78,
+                    "end_line": 92
+                },
+                {
+                    "name": "test_request_recovery",
+                    "start_line": 95,
+                    "end_line": 115
+                },
+                {
+                    "name": "test_requests_after_timeout_are_not_received",
+                    "start_line": 117,
+                    "end_line": 128
+                },
+                {
+                    "name": "test_request_recovery_with_bigger_timeout",
+                    "start_line": 130,
+                    "end_line": 142
+                },
+                {
+                    "name": "test_server_finishes_on_error",
+                    "start_line": 144,
+                    "end_line": 154
+                },
+                {
+                    "name": "test_server_finishes_when_no_connections",
+                    "start_line": 156,
+                    "end_line": 165
+                }
+            ],
+            "classes": [
+                {
+                    "name": "TestTestServer",
+                    "start_line": 11,
+                    "end_line": 165
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\test_utils.py",
+            "functions": [
+                {
+                    "name": "test_io_streams",
+                    "start_line": 61,
+                    "end_line": 64
+                },
+                {
+                    "name": "test_super_len_correctly_calculates_len_of_partially_read_file",
+                    "start_line": 66,
+                    "end_line": 70
+                },
+                {
+                    "name": "test_super_len_handles_files_raising_weird_errors_in_tell",
+                    "start_line": 73,
+                    "end_line": 83
+                },
+                {
+                    "name": "__len__",
+                    "start_line": 77,
+                    "end_line": 78
+                },
+                {
+                    "name": "tell",
+                    "start_line": 80,
+                    "end_line": 81
+                },
+                {
+                    "name": "test_super_len_tell_ioerror",
+                    "start_line": 86,
+                    "end_line": 96
+                },
+                {
+                    "name": "tell",
+                    "start_line": 90,
+                    "end_line": 91
+                },
+                {
+                    "name": "seek",
+                    "start_line": 93,
+                    "end_line": 94
+                },
+                {
+                    "name": "test_string",
+                    "start_line": 98,
+                    "end_line": 99
+                },
+                {
+                    "name": "test_file",
+                    "start_line": 108,
+                    "end_line": 113
+                },
+                {
+                    "name": "test_tarfile_member",
+                    "start_line": 115,
+                    "end_line": 125
+                },
+                {
+                    "name": "test_super_len_with__len__",
+                    "start_line": 127,
+                    "end_line": 130
+                },
+                {
+                    "name": "test_super_len_with_no__len__",
+                    "start_line": 132,
+                    "end_line": 137
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 134,
+                    "end_line": 135
+                },
+                {
+                    "name": "test_super_len_with_tell",
+                    "start_line": 139,
+                    "end_line": 143
+                },
+                {
+                    "name": "test_super_len_with_fileno",
+                    "start_line": 145,
+                    "end_line": 149
+                },
+                {
+                    "name": "test_super_len_with_no_matches",
+                    "start_line": 151,
+                    "end_line": 153
+                },
+                {
+                    "name": "test_works",
+                    "start_line": 157,
+                    "end_line": 163
+                },
+                {
+                    "name": "test_not_vulnerable_to_bad_url_parsing",
+                    "start_line": 165,
+                    "end_line": 171
+                },
+                {
+                    "name": "test_empty_default_credentials_ignored",
+                    "start_line": 173,
+                    "end_line": 181
+                },
+                {
+                    "name": "test_valid",
+                    "start_line": 194,
+                    "end_line": 195
+                },
+                {
+                    "name": "test_invalid",
+                    "start_line": 197,
+                    "end_line": 199
+                },
+                {
+                    "name": "test_valid",
+                    "start_line": 213,
+                    "end_line": 214
+                },
+                {
+                    "name": "test_is_filename",
+                    "start_line": 216,
+                    "end_line": 217
+                },
+                {
+                    "name": "no_proxy",
+                    "start_line": 226,
+                    "end_line": 229
+                },
+                {
+                    "name": "test_bypass",
+                    "start_line": 241,
+                    "end_line": 242
+                },
+                {
+                    "name": "test_not_bypass",
+                    "start_line": 252,
+                    "end_line": 253
+                },
+                {
+                    "name": "test_bypass_no_proxy_keyword",
+                    "start_line": 263,
+                    "end_line": 265
+                },
+                {
+                    "name": "test_not_bypass_no_proxy_keyword",
+                    "start_line": 277,
+                    "end_line": 282
+                },
+                {
+                    "name": "test_valid",
+                    "start_line": 286,
+                    "end_line": 287
+                },
+                {
+                    "name": "test_invalid",
+                    "start_line": 290,
+                    "end_line": 291
+                },
+                {
+                    "name": "test_valid",
+                    "start_line": 295,
+                    "end_line": 296
+                },
+                {
+                    "name": "test_invalid",
+                    "start_line": 308,
+                    "end_line": 309
+                },
+                {
+                    "name": "test_valid",
+                    "start_line": 313,
+                    "end_line": 314
+                },
+                {
+                    "name": "test_invalid",
+                    "start_line": 316,
+                    "end_line": 317
+                },
+                {
+                    "name": "test_guess_filename_invalid",
+                    "start_line": 325,
+                    "end_line": 326
+                },
+                {
+                    "name": "test_guess_filename_valid",
+                    "start_line": 335,
+                    "end_line": 339
+                },
+                {
+                    "name": "test_unzipped_paths_unchanged",
+                    "start_line": 352,
+                    "end_line": 353
+                },
+                {
+                    "name": "test_zipped_paths_extracted",
+                    "start_line": 355,
+                    "end_line": 369
+                },
+                {
+                    "name": "test_invalid_unc_path",
+                    "start_line": 371,
+                    "end_line": 373
+                },
+                {
+                    "name": "test_none",
+                    "start_line": 377,
+                    "end_line": 379
+                },
+                {
+                    "name": "test_pragmas",
+                    "start_line": 394,
+                    "end_line": 397
+                },
+                {
+                    "name": "test_precedence",
+                    "start_line": 399,
+                    "end_line": 405
+                },
+                {
+                    "name": "test_encoded",
+                    "start_line": 422,
+                    "end_line": 424
+                },
+                {
+                    "name": "test_bad_utf_like_encoding",
+                    "start_line": 426,
+                    "end_line": 427
+                },
+                {
+                    "name": "test_guess_by_bom",
+                    "start_line": 438,
+                    "end_line": 440
+                },
+                {
+                    "name": "test_get_auth_from_url",
+                    "start_line": 472,
+                    "end_line": 473
+                },
+                {
+                    "name": "test_requote_uri_with_unquoted_percents",
+                    "start_line": 491,
+                    "end_line": 493
+                },
+                {
+                    "name": "test_unquote_unreserved",
+                    "start_line": 511,
+                    "end_line": 512
+                },
+                {
+                    "name": "test_dotted_netmask",
+                    "start_line": 523,
+                    "end_line": 524
+                },
+                {
+                    "name": "test_select_proxies",
+                    "start_line": 563,
+                    "end_line": 565
+                },
+                {
+                    "name": "test_parse_dict_header",
+                    "start_line": 575,
+                    "end_line": 576
+                },
+                {
+                    "name": "test__parse_content_type_header",
+                    "start_line": 635,
+                    "end_line": 636
+                },
+                {
+                    "name": "test_get_encoding_from_headers",
+                    "start_line": 654,
+                    "end_line": 655
+                },
+                {
+                    "name": "test_iter_slices",
+                    "start_line": 669,
+                    "end_line": 674
+                },
+                {
+                    "name": "test_parse_header_links",
+                    "start_line": 696,
+                    "end_line": 697
+                },
+                {
+                    "name": "test_prepend_scheme_if_needed",
+                    "start_line": 713,
+                    "end_line": 714
+                },
+                {
+                    "name": "test_to_native_string",
+                    "start_line": 725,
+                    "end_line": 726
+                },
+                {
+                    "name": "test_urldefragauth",
+                    "start_line": 740,
+                    "end_line": 741
+                },
+                {
+                    "name": "test_should_bypass_proxies",
+                    "start_line": 759,
+                    "end_line": 771
+                },
+                {
+                    "name": "test_should_bypass_proxies_pass_only_hostname",
+                    "start_line": 787,
+                    "end_line": 793
+                },
+                {
+                    "name": "test_add_dict_to_cookiejar",
+                    "start_line": 803,
+                    "end_line": 810
+                },
+                {
+                    "name": "test_unicode_is_ascii",
+                    "start_line": 821,
+                    "end_line": 822
+                },
+                {
+                    "name": "test_should_bypass_proxies_no_proxy",
+                    "start_line": 838,
+                    "end_line": 844
+                },
+                {
+                    "name": "test_should_bypass_proxies_no_proxy_domain_boundary",
+                    "start_line": 861,
+                    "end_line": 867
+                },
+                {
+                    "name": "test_should_bypass_proxies_win_registry",
+                    "start_line": 886,
+                    "end_line": 920
+                },
+                {
+                    "name": "Close",
+                    "start_line": 895,
+                    "end_line": 896
+                },
+                {
+                    "name": "OpenKey",
+                    "start_line": 901,
+                    "end_line": 902
+                },
+                {
+                    "name": "QueryValueEx",
+                    "start_line": 904,
+                    "end_line": 911
+                },
+                {
+                    "name": "test_should_bypass_proxies_win_registry_bad_values",
+                    "start_line": 924,
+                    "end_line": 953
+                },
+                {
+                    "name": "Close",
+                    "start_line": 931,
+                    "end_line": 932
+                },
+                {
+                    "name": "OpenKey",
+                    "start_line": 936,
+                    "end_line": 937
+                },
+                {
+                    "name": "QueryValueEx",
+                    "start_line": 939,
+                    "end_line": 945
+                },
+                {
+                    "name": "test_set_environ",
+                    "start_line": 965,
+                    "end_line": 971
+                },
+                {
+                    "name": "test_set_environ_raises_exception",
+                    "start_line": 974,
+                    "end_line": 981
+                },
+                {
+                    "name": "test_should_bypass_proxies_win_registry_ProxyOverride_value",
+                    "start_line": 985,
+                    "end_line": 1013
+                },
+                {
+                    "name": "Close",
+                    "start_line": 992,
+                    "end_line": 993
+                },
+                {
+                    "name": "OpenKey",
+                    "start_line": 997,
+                    "end_line": 998
+                },
+                {
+                    "name": "QueryValueEx",
+                    "start_line": 1000,
+                    "end_line": 1007
+                }
+            ],
+            "classes": [
+                {
+                    "name": "TestSuperLen",
+                    "start_line": 50,
+                    "end_line": 153
+                },
+                {
+                    "name": "BoomFile",
+                    "start_line": 76,
+                    "end_line": 81
+                },
+                {
+                    "name": "NoLenBoomFile",
+                    "start_line": 89,
+                    "end_line": 94
+                },
+                {
+                    "name": "LenFile",
+                    "start_line": 133,
+                    "end_line": 135
+                },
+                {
+                    "name": "TestGetNetrcAuth",
+                    "start_line": 156,
+                    "end_line": 181
+                },
+                {
+                    "name": "TestToKeyValList",
+                    "start_line": 184,
+                    "end_line": 199
+                },
+                {
+                    "name": "TestUnquoteHeaderValue",
+                    "start_line": 202,
+                    "end_line": 217
+                },
+                {
+                    "name": "TestGetEnvironProxies",
+                    "start_line": 220,
+                    "end_line": 282
+                },
+                {
+                    "name": "TestIsIPv4Address",
+                    "start_line": 285,
+                    "end_line": 291
+                },
+                {
+                    "name": "TestIsValidCIDR",
+                    "start_line": 294,
+                    "end_line": 309
+                },
+                {
+                    "name": "TestAddressInNetwork",
+                    "start_line": 312,
+                    "end_line": 317
+                },
+                {
+                    "name": "TestGuessFilename",
+                    "start_line": 320,
+                    "end_line": 339
+                },
+                {
+                    "name": "TestExtractZippedPaths",
+                    "start_line": 342,
+                    "end_line": 373
+                },
+                {
+                    "name": "TestContentEncodingDetection",
+                    "start_line": 376,
+                    "end_line": 405
+                },
+                {
+                    "name": "TestGuessJSONUTF",
+                    "start_line": 408,
+                    "end_line": 440
+                },
+                {
+                    "name": "RegHandle",
+                    "start_line": 894,
+                    "end_line": 896
+                },
+                {
+                    "name": "RegHandle",
+                    "start_line": 930,
+                    "end_line": 932
+                },
+                {
+                    "name": "RegHandle",
+                    "start_line": 991,
+                    "end_line": 993
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\utils.py",
+            "functions": [
+                {
+                    "name": "override_environ",
+                    "start_line": 6,
+                    "end_line": 17
+                }
+            ],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\__init__.py",
+            "functions": [],
+            "classes": []
+        },
+        {
+            "file": "repositories/requests\\tests\\testserver\\server.py",
+            "functions": [
+                {
+                    "name": "consume_socket_content",
+                    "start_line": 7,
+                    "end_line": 22
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 30,
+                    "end_line": 49
+                },
+                {
+                    "name": "text_response_server",
+                    "start_line": 52,
+                    "end_line": 59
+                },
+                {
+                    "name": "text_response_handler",
+                    "start_line": 53,
+                    "end_line": 57
+                },
+                {
+                    "name": "basic_response_server",
+                    "start_line": 62,
+                    "end_line": 65
+                },
+                {
+                    "name": "run",
+                    "start_line": 67,
+                    "end_line": 80
+                },
+                {
+                    "name": "_create_socket_and_bind",
+                    "start_line": 82,
+                    "end_line": 86
+                },
+                {
+                    "name": "_close_server_sock_ignore_errors",
+                    "start_line": 88,
+                    "end_line": 92
+                },
+                {
+                    "name": "_handle_requests",
+                    "start_line": 94,
+                    "end_line": 103
+                },
+                {
+                    "name": "_accept_connection",
+                    "start_line": 105,
+                    "end_line": 115
+                },
+                {
+                    "name": "__enter__",
+                    "start_line": 117,
+                    "end_line": 121
+                },
+                {
+                    "name": "__exit__",
+                    "start_line": 123,
+                    "end_line": 135
+                },
+                {
+                    "name": "__init__",
+                    "start_line": 139,
+                    "end_line": 169
+                },
+                {
+                    "name": "_create_socket_and_bind",
+                    "start_line": 171,
+                    "end_line": 176
+                }
+            ],
+            "classes": [
+                {
+                    "name": "Server",
+                    "start_line": 25,
+                    "end_line": 135
+                },
+                {
+                    "name": "TLSServer",
+                    "start_line": 138,
+                    "end_line": 176
+                }
+            ]
+        },
+        {
+            "file": "repositories/requests\\tests\\testserver\\__init__.py",
+            "functions": [],
+            "classes": []
+        }
+    ]
+}
