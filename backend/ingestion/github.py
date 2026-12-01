@@ -1,18 +1,13 @@
 import os
-import shutil
+import uuid
 import git
 
 
 REPOSITORY_DIR = "repositories"
 
 
-def clone_repository(repo_url: str) -> str:
-    """
-    Clone a GitHub repository locally.
-
-    Returns:
-        Path to the cloned repository.
-    """
+def clone_repository(repo_url: str):
+   
 
     os.makedirs(REPOSITORY_DIR, exist_ok=True)
 
@@ -21,16 +16,19 @@ def clone_repository(repo_url: str) -> str:
     if repository_name.endswith(".git"):
         repository_name = repository_name[:-4]
 
+    # Generate a unique folder name for every clone
+    unique_id = uuid.uuid4().hex[:8]
+
+    folder_name = f"{repository_name}_{unique_id}"
+
     repository_path = os.path.join(
         REPOSITORY_DIR,
-        repository_name
+        folder_name
     )
 
-    # If repository already exists, remove it
-    if os.path.exists(repository_path):
-        shutil.rmtree(repository_path)
-
     print(f"Cloning repository: {repo_url}")
+    print(f"Destination: {repository_path}")
+
 
     git.Repo.clone_from(
         repo_url,
