@@ -30,7 +30,8 @@ def build_code_index(repository_path: str):
             "file": result["file"],
             "functions": result["functions"],
             "classes": result["classes"],
-            "imports": result["imports"]
+            "imports": result["imports"],
+            "calls": result["calls"]
         }
 
         code_index["files"].append(file_info)
