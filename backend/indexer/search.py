@@ -193,3 +193,16 @@ if __name__ == "__main__":
         )
     else:
         print("Function not found.")
+
+
+def find_references(repository_path: str, function_name: str):
+    """
+    Find textual references to a function throughout a repository.
+    """
+
+    results = search_source_content(
+        repository_path,
+        function_name
+    )
+
+    return results
