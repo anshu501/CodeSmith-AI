@@ -48,8 +48,9 @@ def extract_code_entities(tree, source_code):
     functions = []
     classes = []
     imports = []
+    calls=[]
 
-    def walk(node):
+    def walk(node, current_function=None, current_class=None):
 
                 # ------------------------------------------
         # Import statements
@@ -80,6 +81,27 @@ def extract_code_entities(tree, source_code):
                 ].decode("utf-8")
 
                 imports.append(import_name)
+
+                # ------------------------------------------
+        # Function calls
+        # ------------------------------------------
+
+        if node.type == "call":
+
+            function_node = node.child_by_field_name("function")
+
+            if function_node:
+
+                call_name = source_code[
+                    function_node.start_byte:
+                    function_node.end_byte
+                ].decode("utf-8")
+
+                calls.append({
+                    "caller": current_function,
+                    "name": call_name,
+                    "line": node.start_point[0] + 1
+                })
         # ------------------------------------------
         # Function definition
         # ------------------------------------------
@@ -97,6 +119,7 @@ def extract_code_entities(tree, source_code):
 
                 functions.append({
                     "name": name,
+                    "class_name": current_class,
                     "start_line": node.start_point[0] + 1,
                     "end_line": node.end_point[0] + 1
                 })
@@ -127,17 +150,33 @@ def extract_code_entities(tree, source_code):
         # ------------------------------------------
 
         for child in node.children:
-            walk(child)
+            if node.type == "class_definition":
+                name_node = node.child_by_field_name("name")
+                class_name = source_code[
+                    name_node.start_byte:name_node.end_byte
+                ].decode("utf-8")
 
+                walk(child, current_function, class_name)
+
+            elif node.type == "function_definition":
+                name_node = node.child_by_field_name("name")
+                function_name = source_code[
+                    name_node.start_byte:name_node.end_byte
+                ].decode("utf-8")
+
+                walk(child, function_name, current_class)
+
+            else:
+                walk(child, current_function, current_class)
     # Start walking from the root
     walk(tree.root_node)
 
     return {
         "functions": functions,
         "classes": classes,
-        "imports": imports
+        "imports": imports,
+        "calls": calls
     }
-
 
 # --------------------------------------------------
 # 4. Test the parser
