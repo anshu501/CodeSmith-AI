@@ -8,10 +8,12 @@ from backend.indexer.search import(
     search_functions,
     search_classes,
     search_source_content,
+    find_references,
 )
-
+from backend.indexer.function_retriever import get_function_source
 import json 
 import os
+import re
 
 app = FastAPI(title = "Codesmith AI",
               description = "AI-powered software enginerring platform",
@@ -85,37 +87,154 @@ def analyze_repository(request: RepositoryRequest):
 
 
 @app.get("/code/search")
-def search_code(query: str):
-    if not os.path.exists(INDEX_PATH):
-        raise HTTPException(
-            status_code=404,
-            detail="Code index not found."
-        )
+def search_code(repository_id: str, query: str):
 
-    with open(INDEX_PATH, "r", encoding="utf-8") as file:
-        code_index = json.load(file)
+    # Construct the selected repository's index path
+    repository_path = os.path.join(
+        "repositories",
+        repository_id
+    )
 
-    return {
-        "query": query,
-        "functions": search_functions(code_index, query),
-        "classes": search_classes(code_index, query),
-    }
+    index_path = os.path.join(
+        repository_path,
+        "code_index.json"
+    )
 
-
-@app.get("/code/content-search")
-def search_code_content(query: str):
-    if not os.path.isdir(REPOSITORY_PATH):
+    if not os.path.isdir(repository_path):
         raise HTTPException(
             status_code=404,
             detail="Repository not found."
         )
 
-    results = search_source_content(REPOSITORY_PATH, query)
+    if not os.path.isfile(index_path):
+        raise HTTPException(
+            status_code=404,
+            detail="Code index not found."
+        )
+
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", repository_id):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid repository ID."
+        )
+
+    with open(index_path, "r", encoding="utf-8") as file:
+        code_index = json.load(file)
 
     return {
+        "repository": repository_id,
         "query": query,
-        "total_matches": len(results),
-        "results": results,
+        "functions": search_functions(code_index, query),
+        "classes": search_classes(code_index, query)
     }
 
-    
+
+@app.get("/code/content-search")
+def search_code_content(repository_id: str, query: str):
+
+    repository_path = os.path.join(
+        "repositories",
+        repository_id
+    )
+
+    if not os.path.isdir(repository_path):
+        raise HTTPException(
+            status_code=404,
+            detail="Repository not found."
+        )
+
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", repository_id):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid repository ID."
+        )
+
+    results = search_source_content(
+        repository_path,
+        query
+    )
+
+    return {
+        "repository": repository_id,
+        "query": query,
+        "total_matches": len(results),
+        "results": results
+    }
+
+@app.get("/code/function")
+def retrieve_function(repository_id: str, function_name: str):
+
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", repository_id):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid repository ID."
+        )
+
+    repository_path = os.path.join(
+        "repositories",
+        repository_id
+    )
+
+    if not os.path.isdir(repository_path):
+        raise HTTPException(
+            status_code=404,
+            detail="Repository not found."
+        )
+
+    try:
+        results = get_function_source(
+            repository_path,
+            function_name
+        )
+
+        if not results:
+            raise HTTPException(
+                status_code=404,
+                detail="Function not found."
+            )
+
+        return {
+            "repository": repository_id,
+            "function_name": function_name,
+            "total_matches": len(results),
+            "results": results
+        }
+
+    except FileNotFoundError:
+        raise HTTPException(
+            status_code=404,
+            detail="Code index not found."
+        )
+
+
+@app.get("/code/references")
+def get_code_references(repository_id: str, function_name: str):
+
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+", repository_id):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid repository ID."
+        )
+
+    repository_path = os.path.join(
+        "repositories",
+        repository_id
+    )
+
+    if not os.path.isdir(repository_path):
+        raise HTTPException(
+            status_code=404,
+            detail="Repository not found."
+        )
+
+    results = find_references(
+        repository_path,
+        function_name
+    )
+
+    return {
+        "repository": repository_id,
+        "function_name": function_name,
+        "total_references": len(results),
+        "references": results
+    }
