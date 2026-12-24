@@ -47,9 +47,39 @@ def extract_code_entities(tree, source_code):
 
     functions = []
     classes = []
+    imports = []
 
     def walk(node):
 
+                # ------------------------------------------
+        # Import statements
+        # ------------------------------------------
+
+        if node.type == "import_statement":
+
+            for child in node.named_children:
+
+                if child.type == "dotted_name":
+
+                    import_name = source_code[
+                        child.start_byte:
+                        child.end_byte
+                    ].decode("utf-8")
+
+                    imports.append(import_name)
+
+        elif node.type == "import_from_statement":
+
+            module_node = node.child_by_field_name("module")
+
+            if module_node:
+
+                import_name = source_code[
+                    module_node.start_byte:
+                    module_node.end_byte
+                ].decode("utf-8")
+
+                imports.append(import_name)
         # ------------------------------------------
         # Function definition
         # ------------------------------------------
@@ -104,7 +134,8 @@ def extract_code_entities(tree, source_code):
 
     return {
         "functions": functions,
-        "classes": classes
+        "classes": classes,
+        "imports": imports
     }
 
 
