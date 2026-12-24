@@ -44,7 +44,8 @@ def parse_repository(repository_path: str):
                 all_entities.append({
                     "file": file_path,
                     "functions": entities["functions"],
-                    "classes": entities["classes"]
+                    "classes": entities["classes"],
+                    "imports": entities["imports"]
                 })
 
             except Exception as e:
