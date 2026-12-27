@@ -99,6 +99,7 @@ def extract_code_entities(tree, source_code):
 
                 calls.append({
                     "caller": current_function,
+                    "caller_class": current_class,
                     "name": call_name,
                     "line": node.start_point[0] + 1
                 })
@@ -117,11 +118,24 @@ def extract_code_entities(tree, source_code):
                     name_node.end_byte
                 ].decode("utf-8")
 
+                is_overload = False
+
+                if node.parent.type == "decorated_definition":
+                    for child in node.parent.children:
+                        if child.type == "decorator":
+                            decorator_text = source_code[
+                                child.start_byte:child.end_byte
+                            ].decode("utf-8").strip()
+
+                            if decorator_text == "@overload":
+                                is_overload = True
+
                 functions.append({
                     "name": name,
                     "class_name": current_class,
                     "start_line": node.start_point[0] + 1,
-                    "end_line": node.end_point[0] + 1
+                    "end_line": node.end_point[0] + 1,
+                    "is_overload": is_overload
                 })
 
         # ------------------------------------------
@@ -283,3 +297,34 @@ if __name__ == "__main__":
 
         print("\nERROR while parsing:")
         print(str(e))
+
+#temp
+if __name__ == "__main__":
+    path = "repositories/requests_8f91c133/src/requests/auth.py"
+
+    tree, source_code = parse_python_file(path)
+
+    def inspect_functions(node):
+        if node.type == "function_definition":
+            if 90 <= node.start_point[0] + 1 <= 98:
+                print("\nFunction:", node)
+                print("Parent type:", node.parent.type)
+
+                if node.parent.type == "decorated_definition":
+                    print("Parent children:")
+
+                    for child in node.parent.children:
+                         if child.type == "decorator":
+                            decorator_text = source_code[
+                                child.start_byte:child.end_byte
+                            ].decode("utf-8")
+
+                            print("Decorator:", decorator_text)
+
+                for child in node.children:
+                    print(child.type, child)
+
+        for child in node.children:
+            inspect_functions(child)
+
+    inspect_functions(tree.root_node)
