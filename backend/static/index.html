@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodeSmith AI</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c31;--line:#293653;--muted:#9aa9c4;--accent:#8b9cff;--green:#69d6ad}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#1a2850 0,#0b1020 42%);color:#eef2ff;font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
+header{padding:28px max(22px,calc((100% - 1180px)/2));border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px}h1{margin:0;font-size:25px}header p{margin:4px 0 0;color:var(--muted)}.pill{border:1px solid #315b50;color:var(--green);padding:6px 11px;border-radius:20px;font-size:12px}
+main{max-width:1180px;margin:26px auto;padding:0 20px;display:grid;grid-template-columns:330px 1fr;gap:20px}.panel{background:rgba(20,28,49,.94);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 12px 35px #0002}h2{font-size:17px;margin:0 0 14px}h3{font-size:15px;margin:18px 0 8px;color:#cbd5ff}label{display:block;color:var(--muted);font-size:12px;margin:12px 0 5px}input,textarea,select{width:100%;background:#0c1428;border:1px solid #34415e;border-radius:8px;padding:10px;color:#eef2ff;font:inherit}textarea{min-height:100px;resize:vertical}button{border:0;background:var(--accent);color:#0b1020;padding:10px 13px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:10px}button.secondary{background:#283653;color:#e7ebff}button:disabled{opacity:.5;cursor:wait}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.actions button{margin:0}.muted{color:var(--muted);font-size:12px}.status{margin-top:12px;color:var(--muted);min-height:22px}.result{white-space:pre-wrap;overflow-wrap:anywhere;background:#091122;border:1px solid var(--line);padding:14px;border-radius:9px;min-height:160px;max-height:620px;overflow:auto;font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}.result a{color:var(--accent)}.editor{min-height:150px;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px}.tag{font-size:11px;color:var(--green);border:1px solid #315b50;padding:3px 8px;border-radius:20px}.wide{grid-column:1/-1}.hidden{display:none}
+@media(max-width:800px){main{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body>
+<header><div><h1>⌘ CodeSmith AI</h1><p>Your local AI codebase engineer · Powered by Ollama</p></div><span class="pill" id="health">Checking backend…</span></header>
+<main>
+<section class="panel">
+<h2>1 · Connect a repository</h2>
+<label for="repoUrl">Public Git repository URL</label><input id="repoUrl" placeholder="https://github.com/owner/repository">
+<button id="analyze">Analyze repository</button>
+<div class="status" id="repoStatus">Paste a GitHub URL to get started.</div>
+<label for="repoId">Repository ID</label><input id="repoId" placeholder="e.g. requests_ab12cd34">
+<button class="secondary" id="index">Build / refresh AI index</button>
+<div class="status" id="indexStatus"></div>
+<p class="muted">Repositories are cloned into the local <code>repositories/</code> folder. Private repositories may require authentication configured on your machine.</p>
+</section>
+<section class="panel">
+<div class="topline"><h2>2 · Work with your codebase</h2><span class="tag">Local AI</span></div>
+<label for="question">Ask a codebase question</label><textarea id="question" placeholder="Where is retry logic implemented? Explain how this class works…"></textarea>
+<button id="ask">Ask CodeSmith</button>
+<label for="issue">Describe a bug or paste an error</label><textarea id="issue" placeholder="Bug: Session cookies are not reused between requests…"></textarea>
+<label for="traceback">Traceback (optional)</label><textarea id="traceback" placeholder="Paste the full traceback here…"></textarea>
+<div class="actions">
+<button id="investigate">Investigate bug</button><button id="fix" class="secondary">Propose a fix</button>
+<button id="tests" class="secondary">Generate tests</button><button id="summary" class="secondary">Repository summary</button>
+</div>
+<div class="status" id="actionStatus"></div>
+<h3>4 · Review and apply a fix</h3>
+<label for="patchEditor">Review the proposed unified diff, then paste it here to apply</label>
+<textarea id="patchEditor" class="editor" placeholder="Paste the complete diff --git ... patch from the proposal. Nothing is changed until you click Apply reviewed patch."></textarea>
+<div class="actions"><button id="applyPatch">Apply reviewed patch</button><button id="rollbackPatch" class="secondary" disabled>Rollback last patch</button></div>
+<div class="status" id="patchStatus">Patch application performs a Git pre-check and keeps a rollback copy.</div>
+<h3>5 · Save and run generated tests</h3>
+<label for="testsEditor">Review generated pytest code before saving</label>
+<textarea id="testsEditor" class="editor" placeholder="Generate tests above, review the code, then save it into tests/."></textarea>
+<div class="actions"><button id="saveTests" class="secondary">Save reviewed tests</button><button id="runTests">Run pytest</button></div>
+<div class="status" id="testStatus">Tests execute repository code. Only run tests from repositories you trust.</div>
+</section>
+<section class="panel wide">
+<div class="topline"><h2>3 · Results</h2><button class="secondary" id="copy">Copy result</button></div>
+<pre class="result" id="output">Your answers, investigations, proposed diffs and generated tests will appear here.</pre>
+<p class="muted">Workflow: investigate → propose fix → review diff → apply → save tests → run pytest → inspect results. Patch application is explicit and reversible. Test execution runs code from the repository; only use trusted repositories.</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);let lastResult='';
+function repo(){const v=$('repoId').value.trim();if(!v)throw Error('Analyze a repository or enter its repository ID first.');return encodeURIComponent(v)}
+async function api(path,body){const opts=body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{};const r=await fetch(path,opts);const data=await r.json().catch(()=>({detail:'Server returned a non-JSON response'}));if(!r.ok)throw Error(data.detail||`Request failed (${r.status})`);return data}
+function show(data){lastResult=typeof data==='string'?data:JSON.stringify(data,null,2);$('output').textContent=lastResult}
+async function run(button,status,fn){button.disabled=true;status.textContent='Working… this may take a little while with a local model.';try{const data=await fn();show(data);status.textContent='Completed successfully.'}catch(e){status.textContent='Error: '+e.message;show({error:e.message})}finally{button.disabled=false}}
+$('analyze').onclick=()=>run($('analyze'),$('repoStatus'),async()=>{const data=await api('/repositories/analyze',{url:$('repoUrl').value.trim()});$('repoId').value=data.repository_id;return data});
+$('index').onclick=()=>run($('index'),$('indexStatus'),()=>api(`/ai/index/${repo()}`,{}));
+$('ask').onclick=()=>run($('ask'),$('actionStatus'),()=>api(`/ai/ask/${repo()}`,{question:$('question').value,top_k:8}));
+function engineering(path){return ()=>run($(path.button),$('actionStatus'),()=>api(`/ai/${path.endpoint}/${repo()}`,{description:$('issue').value,traceback:$('traceback').value,top_k:10,test_framework:'pytest'}))}
+$('investigate').onclick=engineering({button:'investigate',endpoint:'investigate'});
+$('fix').onclick=()=>run($('fix'),$('actionStatus'),async()=>{const data=await api(`/ai/propose-fix/${repo()}`,{description:$('issue').value,traceback:$('traceback').value,top_k:10,test_framework:'pytest'});const proposal=data.proposal||'';const match=proposal.match(/```diff\s*([\s\S]*?)```/i);if(match)$('patchEditor').value=match[1].trim();return data});
+$('tests').onclick=()=>run($('tests'),$('actionStatus'),async()=>{const data=await api(`/ai/generate-tests/${repo()}`,{description:$('issue').value,traceback:$('traceback').value,top_k:10,test_framework:'pytest'});$('testsEditor').value=data.generated_tests||'';return data});
+$('summary').onclick=()=>run($('summary'),$('actionStatus'),()=>api(`/repositories/${repo()}`));
+let lastPatchId='', savedTestPath='';
+$('applyPatch').onclick=()=>run($('applyPatch'),$('patchStatus'),async()=>{const data=await api(`/engineering/apply-patch/${repo()}`,{patch:$('patchEditor').value});lastPatchId=data.patch_id;$('rollbackPatch').disabled=false;return data});
+$('rollbackPatch').onclick=()=>run($('rollbackPatch'),$('patchStatus'),async()=>{if(!lastPatchId)throw Error('No patch has been applied in this session.');const data=await api(`/engineering/rollback-patch/${repo()}`,{patch_id:lastPatchId});$('rollbackPatch').disabled=true;lastPatchId='';return data});
+$('saveTests').onclick=()=>run($('saveTests'),$('testStatus'),async()=>{const data=await api(`/engineering/save-tests/${repo()}`,{content:$('testsEditor').value,filename:'test_codesmith_generated.py'});savedTestPath=data.test_file;return data});
+$('runTests').onclick=()=>run($('runTests'),$('testStatus'),async()=>{const data=await api(`/engineering/run-tests/${repo()}`,{test_path:savedTestPath,timeout:120});return data});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(lastResult);$('actionStatus').textContent='Result copied.'}catch(e){$('actionStatus').textContent='Clipboard unavailable in this browser.'}};
+api('/health').then(d=>{$('health').textContent=d.ollama?.connected?'Backend + Ollama connected':'Backend running · check Ollama';$('health').style.color=d.ollama?.connected?'var(--green)':'#ffd27d'}).catch(()=>$('health').textContent='Backend unavailable');
+</script></body></html>
